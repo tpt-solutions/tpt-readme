@@ -13,11 +13,11 @@
 ## Overall progress
 
 <!-- PROGRESS:START -->
-**42,397 of 51,641 tasks complete — 82.1%** `████████████████░░░░`
+**42,438 of 51,671 tasks complete — 82.1%** `████████████████░░░░`
 
 | Completed | Remaining | Total | Repos tracked | Repos with no `todo.md` |
 |---:|---:|---:|---:|---:|
-| 42,397 | 9,244 | 51,641 | 369 | 27 |
+| 42,438 | 9,233 | 51,671 | 369 | 27 |
 
 <sub>Counted from `- [x]` / `- [ ]` checkboxes in each repo's `todo.md`. Updated 2026-11-29 (UTC).</sub>
 
@@ -328,6 +328,7 @@
 | [tpt-shatter](https://github.com/tpt-solutions/tpt-shatter) | 144 | 70 | `███████░░░` 67% |
 | [tpt-w-vault](https://github.com/tpt-solutions/tpt-w-vault) | 52 | 26 | `███████░░░` 67% |
 | [tpt-virtual](https://github.com/tpt-solutions/tpt-virtual) | 99 | 50 | `███████░░░` 66% |
+| [tpt-logos](https://github.com/tpt-solutions/tpt-logos) | 41 | 21 | `███████░░░` 66% |
 | [tpt-filesystem](https://github.com/tpt-solutions/tpt-filesystem) | 69 | 36 | `███████░░░` 66% |
 | [tpt-gitcastle](https://github.com/tpt-solutions/tpt-gitcastle) | 38 | 20 | `███████░░░` 66% |
 | [tpt-mosaic](https://github.com/tpt-solutions/tpt-mosaic) | 76 | 40 | `███████░░░` 66% |
@@ -384,7 +385,6 @@
 | [tpt-imaging](https://github.com/tpt-solutions/tpt-imaging) | 0 | 220 | `░░░░░░░░░░` 0% |
 | [tpt-l-riscv](https://github.com/tpt-solutions/tpt-l-riscv) | 0 | 130 | `░░░░░░░░░░` 0% |
 | [tpt-logic](https://github.com/tpt-solutions/tpt-logic) | 0 | 75 | `░░░░░░░░░░` 0% |
-| [tpt-logos](https://github.com/tpt-solutions/tpt-logos) | 0 | 32 | `░░░░░░░░░░` 0% |
 | [tpt-methuselah](https://github.com/tpt-solutions/tpt-methuselah) | 0 | 75 | `░░░░░░░░░░` 0% |
 | [tpt-molecule](https://github.com/tpt-solutions/tpt-molecule) | 0 | 148 | `░░░░░░░░░░` 0% |
 | [tpt-nova-sim](https://github.com/tpt-solutions/tpt-nova-sim) | 0 | 58 | `░░░░░░░░░░` 0% |
@@ -567,7 +567,7 @@ The "prove it" layer: contracts, refinement/dependent types, solvers, and capabi
 | [tpt-invariant](https://github.com/tpt-solutions/tpt-invariant)<!--s--> 🚧 51%<!--/s--> | Pure-Rust verifier for `#[requires]`, `#[ensures]` and `invariant!` contracts, with no Z3 or FFI |
 | [tpt-lean](https://github.com/tpt-solutions/tpt-lean)<!--s--> 🚧 88%<!--/s--> | Fast Rust toolbox, JSON-RPC API, MCP server and C FFI layer for Lean 4 |
 | [tpt-logic](https://github.com/tpt-solutions/tpt-logic)<!--s--> ⏳ 0%<!--/s--> | Zero-dependency neuro-symbolic verifier: ML outputs are proved against QF_LRA safety contracts before any action runs |
-| [tpt-logos](https://github.com/tpt-solutions/tpt-logos)<!--s--> ⏳ 0%<!--/s--> | Fail-closed compile-time verification for Rust: AST-level refinement types with SMT and e-graph proofs |
+| [tpt-logos](https://github.com/tpt-solutions/tpt-logos)<!--s--> 🚧 66%<!--/s--> | Fail-closed compile-time verification for Rust: AST-level refinement types with SMT and e-graph proofs |
 
 ## Layer 2 — Runtime, I/O & security
 
