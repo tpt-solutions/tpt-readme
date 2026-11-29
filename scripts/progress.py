@@ -129,16 +129,48 @@ def render(org, rows, repos):
     return "\n".join(out)
 
 
+def write_data(path, org, repos, rows):
+    """Export per-repo metadata and task counts as JSON for the GitHub Pages site."""
+    counts = {n: (d, l) for n, d, l in rows}
+    items = []
+    for r in repos:
+        done, left = counts.get(r["name"], (None, None))
+        items.append({
+            "name": r["name"],
+            "url": r["html_url"],
+            "description": (r.get("description") or "").strip(),
+            "language": r.get("language"),
+            "topics": r.get("topics") or [],
+            "stars": r.get("stargazers_count", 0),
+            "pushed_at": r.get("pushed_at"),
+            "done": done,
+            "left": left,
+        })
+    data = {
+        "org": org,
+        "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "repos": sorted(items, key=lambda i: i["name"].lower()),
+    }
+    folder = os.path.dirname(path)
+    if folder:
+        os.makedirs(folder, exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--org", default="tpt-solutions")
     ap.add_argument("--readme", default="README.md")
+    ap.add_argument("--data", default="data/repos.json")
     args = ap.parse_args()
     token = os.environ.get("GITHUB_TOKEN")
 
     repos = list_repos(args.org, token)
     with cf.ThreadPoolExecutor(16) as ex:
         rows = list(ex.map(lambda r: count(args.org, r), repos))
+    write_data(args.data, args.org, repos, rows)
     block = render(args.org, rows, repos)
 
     with open(args.readme, encoding="utf-8") as f:

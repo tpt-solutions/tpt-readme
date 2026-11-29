@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPT Solutions open-source repositories: progress and languages</title>
+<meta name="description" content="Every public TPT Solutions repository: languages, task progress and activity. Memory-safe, dependency-light open-source software, mostly Rust.">
+<link rel="canonical" href="{{BASE_URL}}">
+<meta property="og:title" content="TPT Solutions open-source repositories">
+<meta property="og:description" content="Every public TPT Solutions repository: languages, task progress and activity.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{BASE_URL}}">
+<!-- JSONLD -->
+<style>
+  :root { --bg:#f6f8fa; --fg:#1f2328; --muted:#59636e; --card:#fff; --line:#d1d9e0; --accent:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --card:#161b22; --line:#30363d; --accent:#58a6ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+  header, main { max-width: 1200px; margin: 0 auto; padding: 1.25rem 1rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+  a { color: var(--accent); }
+  .sub { color: var(--muted); margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; margin: 1rem 0; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: .75rem 1rem; }
+  .stat b { display: block; font-size: 1.4rem; }
+  .stat span { color: var(--muted); font-size: .85rem; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; }
+  .controls input, .controls select { font: inherit; padding: .4rem .6rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  .controls input { flex: 1 1 220px; }
+  .langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .35rem .9rem; }
+  .lang { display: grid; grid-template-columns: 9rem 1fr 2.5rem; gap: .5rem; align-items: center; background: none; border: 0; padding: .15rem 0; color: var(--fg); font: inherit; text-align: left; cursor: pointer; }
+  .lang .bar { height: .6rem; background: var(--accent); border-radius: 4px; opacity: .8; }
+  .lang.active span:first-child { font-weight: 700; }
+  .lang small { color: var(--muted); text-align: right; }
+  .tiles { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tile { flex: var(--w) 1 0; min-width: 120px; min-height: 72px; padding: .5rem .6rem; border-radius: 6px; color: #fff; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+  .tile:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
+  .tile .n { font-weight: 600; overflow-wrap: anywhere; font-size: .9rem; }
+  .tile .p { font-size: .78rem; opacity: .92; }
+  .legend { color: var(--muted); font-size: .8rem; margin: .5rem 0 0; }
+  .empty { color: var(--muted); padding: 1rem 0; }
+  details summary { cursor: pointer; font-weight: 600; }
+  #static-list ul { columns: 2 320px; padding-left: 1.1rem; }
+  footer { color: var(--muted); font-size: .85rem; }
+  #error { display: none; color: #cf222e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TPT Solutions open source</h1>
+  <p class="sub">Every public repository: what it is written in, how far along its task list is, and when it last moved. Click a tile for its page.</p>
+  <div class="stats" id="stats"></div>
+  <p id="error">Could not load the repository data. Try again later, or see the <a href="https://github.com/tpt-solutions">organization on GitHub</a>.</p>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>Languages</h2>
+    <div class="langs" id="langs"></div>
+    <p class="legend">Click a language to filter. Click it again to clear.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Repositories</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search name, description or topic" aria-label="Search repositories">
+      <select id="status" aria-label="Filter by progress">
+        <option value="">All progress states</option>
+        <option value="in-progress">In progress</option>
+        <option value="complete">Complete</option>
+        <option value="no-todo">No task list</option>
+      </select>
+      <select id="sort" aria-label="Sort order">
+        <option value="tasks">Most tasks</option>
+        <option value="progress">Most complete</option>
+        <option value="pushed">Recently updated</option>
+        <option value="name">Name</option>
+      </select>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <p class="legend">Tile size = total tasks. Colour = progress, from red (0%) to green (100%). Grey = no task list.</p>
+    <p class="empty" id="empty" hidden>No repositories match these filters.</p>
+  </section>
+
+  <!-- STATIC_REPOS -->
+
+  <footer>
+    <p>Data refreshed daily from each repository's <code>todo.md</code> and GitHub metadata. <span id="updated"></span></p>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = { data: null, lang: "", q: "", status: "", sort: "tasks" };
+
+  const statusOf = (r) => {
+    if (r.done == null) return "no-todo";
+    if (r.done + r.left === 0) return "no-boxes";
+    return r.left === 0 ? "complete" : "in-progress";
+  };
+  const pctOf = (r) => (r.done == null || r.done + r.left === 0) ? null : 100 * r.done / (r.done + r.left);
+  const totalOf = (r) => (r.done || 0) + (r.left || 0);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+  const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "unknown";
+
+  function renderStats(repos) {
+    const tracked = repos.filter((r) => r.done != null && totalOf(r) > 0);
+    const done = tracked.reduce((a, r) => a + r.done, 0);
+    const total = tracked.reduce((a, r) => a + totalOf(r), 0);
+    const complete = repos.filter((r) => statusOf(r) === "complete").length;
+    const langs = new Set(repos.map((r) => r.language).filter(Boolean)).size;
+    const stats = [
+      [repos.length, "public repositories"],
+      [langs, "languages"],
+      [`${done.toLocaleString()} / ${total.toLocaleString()}`, "tasks complete"],
+      [total ? `${(100 * done / total).toFixed(1)}%` : "0%", "overall progress"],
+      [complete, "repositories finished"],
+    ];
+    $("stats").replaceChildren(...stats.map(([v, l]) => {
+      const box = el("div", "stat");
+      box.append(el("b", null, String(v)), el("span", null, l));
+      return box;
+    }));
+  }
+
+  function renderLanguages(repos) {
+    const counts = {};
+    repos.forEach((r) => { const k = r.language || "Unspecified"; counts[k] = (counts[k] || 0) + 1; });
+    const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+    const max = entries.length ? entries[0][1] : 1;
+    $("langs").replaceChildren(...entries.map(([name, n]) => {
+      const btn = el("button", "lang" + (state.lang === name ? " active" : ""));
+      btn.type = "button";
+      const bar = el("div", "bar");
+      bar.style.width = `${Math.max(4, (100 * n) / max)}%`;
+      btn.append(el("span", null, name), bar, el("small", null, String(n)));
+      btn.addEventListener("click", () => {
+        state.lang = state.lang === name ? "" : name;
+        render();
+      });
+      return btn;
+    }));
+  }
+
+  function filtered() {
+    const q = state.q.trim().toLowerCase();
+    let list = state.data.repos.filter((r) => {
+      if (state.lang && (r.language || "Unspecified") !== state.lang) return false;
+      if (state.status && statusOf(r) !== state.status) return false;
+      if (q) {
+        const hay = [r.name, r.description, ...(r.topics || [])].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    const cmp = {
+      tasks: (a, b) => totalOf(b) - totalOf(a),
+      progress: (a, b) => (pctOf(b) ?? -1) - (pctOf(a) ?? -1),
+      pushed: (a, b) => (b.pushed_at || "").localeCompare(a.pushed_at || ""),
+      name: (a, b) => a.name.localeCompare(b.name),
+    }[state.sort];
+    return list.sort((a, b) => cmp(a, b) || a.name.localeCompare(b.name));
+  }
+
+  function renderTiles(list) {
+    $("empty").hidden = list.length > 0;
+    $("tiles").replaceChildren(...list.map((r) => {
+      const p = pctOf(r);
+      const tile = el("a", "tile");
+      tile.href = `repos/${encodeURIComponent(r.name)}.html`;
+      tile.title = `${r.name}: ${r.description || "no description"}`;
+      tile.style.setProperty("--w", Math.max(totalOf(r), 15));
+      tile.style.background = p == null ? "hsl(0 0% 45%)" : `hsl(${Math.round(1.2 * p)} 55% 36%)`;
+      const label = p == null ? "no task list" : `${Math.round(p)}%`;
+      tile.append(el("span", "n", r.name), el("span", "p", label));
+      return tile;
+    }));
+  }
+
+  function render() {
+    renderLanguages(state.data.repos);
+    renderTiles(filtered());
+  }
+
+  function init(data) {
+    state.data = data;
+    renderStats(data.repos);
+    $("updated").textContent = `Last updated ${fmtDate(data.updated)}.`;
+    render();
+    $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+    $("status").addEventListener("change", (e) => { state.status = e.target.value; render(); });
+    $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  }
+
+  fetch("data/repos.json", { cache: "no-cache" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(init)
+    .catch(() => { $("error").style.display = "block"; });
+})();
+</script>
+</body>
+</html>

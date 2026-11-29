@@ -1,12 +1,22 @@
-name: Update progress counter
+name: Update progress counter and deploy site
 
 on:
   schedule:
     - cron: "0 3 * * *"   # daily, 03:00 UTC
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "site/**"
+      - "scripts/**"
+      - ".github/workflows/progress.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   progress:
@@ -16,12 +26,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/progress.py --org tpt-solutions --readme README.md
+      - run: python scripts/progress.py --org tpt-solutions --readme README.md --data data/repos.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: update progress counter" && git push
+          git add README.md data/repos.json
+          git diff --cached --quiet || (git commit -m "chore: update progress counter" && git push)
+      - name: Build Pages site
+        run: python scripts/build_site.py --data data/repos.json --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: progress
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
