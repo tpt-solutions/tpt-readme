@@ -1,6 +1,6 @@
 {
   "org": "tpt-solutions",
-  "updated": "2026-11-29T10:52:54Z",
+  "updated": "2026-12-06T11:32:20Z",
   "repos": [
     {
       "name": "target-lexicon-mit",
@@ -85,7 +85,7 @@
       "description": "Pure-Rust, AI-native aerodynamics and flight mechanics library — VLM, panel methods, and BEMT solvers, atmospheric modeling, and stability derivative extraction, with no C/C++ FFI or external solver dependencies. MIT/Apache-2.0 dual-licensed.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-10-28T12:27:33Z",
       "done": 183,
       "left": 22
@@ -96,7 +96,7 @@
       "description": "Open-source, cloud-native 5G/6G core network — Go control plane (AMF/SMF/NSSF) + Rust user plane (UPF) with zero-copy XDP/DPDK packet processing. Build your own sovereign mobile network on commodity hardware.",
       "language": null,
       "topics": [],
-      "stars": 0,
+      "stars": 2,
       "pushed_at": "2026-07-19T21:30:34Z",
       "done": 0,
       "left": 57
@@ -111,6 +111,17 @@
       "pushed_at": "2026-07-15T00:42:17Z",
       "done": 49,
       "left": 8
+    },
+    {
+      "name": "tpt-agora",
+      "url": "https://github.com/tpt-solutions/tpt-agora",
+      "description": "Open-source, decentralized digital distribution for games and interactive media. 0% platform cut, P2P delivery, cryptographic ownership, no DRM. Dual-licensed MIT OR Apache-2.0.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-11-29T11:47:49Z",
+      "done": 4,
+      "left": 81
     },
     {
       "name": "tpt-agriculture",
@@ -205,7 +216,7 @@
         "typescript",
         "websocket"
       ],
-      "stars": 1,
+      "stars": 2,
       "pushed_at": "2026-07-24T10:41:59Z",
       "done": null,
       "left": null
@@ -237,7 +248,7 @@
         "vehicle-routing"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-24T00:17:57Z",
+      "pushed_at": "2026-12-01T11:09:45Z",
       "done": 157,
       "left": 28
     },
@@ -259,7 +270,7 @@
         "zero-knowledge-proofs"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-24T20:14:34Z",
+      "pushed_at": "2026-12-03T02:43:43Z",
       "done": 254,
       "left": 8
     },
@@ -275,10 +286,50 @@
         "rust",
         "tree-sitter"
       ],
-      "stars": 0,
-      "pushed_at": "2026-11-29T01:04:18Z",
+      "stars": 1,
+      "pushed_at": "2026-12-06T01:04:37Z",
       "done": 270,
       "left": 5
+    },
+    {
+      "name": "tpt-app-bim",
+      "url": "https://github.com/tpt-solutions/tpt-app-bim",
+      "description": "Application shell for BIM operations: HTTP and WebSocket APIs plus a SolidJS/WASM viewer, built on the tpt-construction engine crates. Dual-licensed MIT OR Apache-2.0.",
+      "language": "Rust",
+      "topics": [
+        "bim",
+        "construction",
+        "gltf",
+        "ifc",
+        "rust",
+        "wasm"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-03T01:17:39Z",
+      "done": 172,
+      "left": 39
+    },
+    {
+      "name": "tpt-app-bim-qto",
+      "url": "https://github.com/tpt-solutions/tpt-app-bim-qto",
+      "description": "Quantity takeoff application shell for TPT Solutions. Runs measurement rules from tpt-construction against neutral BIM models and exports quantities. Rust + SolidJS, multi-tenant via Postgres RLS. MIT OR Apache-2.0.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-04T02:27:56Z",
+      "done": 165,
+      "left": 74
+    },
+    {
+      "name": "tpt-app-erp-rust",
+      "url": "https://github.com/tpt-solutions/tpt-app-erp-rust",
+      "description": "Rust browser client for TPT ERP: sign in, view the chart of accounts and balances, and post journal entries against a running erp-server. Client only, no ledger.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-05T12:29:14Z",
+      "done": 82,
+      "left": 262
     },
     {
       "name": "tpt-appfront",
@@ -297,8 +348,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 0,
-      "pushed_at": "2026-11-28T10:57:58Z",
+      "stars": 1,
+      "pushed_at": "2026-12-01T10:09:46Z",
       "done": 249,
       "left": 6
     },
@@ -412,7 +463,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-09-24T03:22:47Z",
+      "pushed_at": "2026-12-05T01:48:40Z",
       "done": 73,
       "left": 3
     },
@@ -445,7 +496,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-24T10:44:26Z",
+      "pushed_at": "2026-12-01T11:11:50Z",
       "done": 90,
       "left": 4
     },
@@ -626,7 +677,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-25T22:19:43Z",
+      "pushed_at": "2026-11-30T16:31:03Z",
       "done": 97,
       "left": 36
     },
@@ -648,7 +699,7 @@
         "zarr"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-25T21:16:59Z",
+      "pushed_at": "2026-12-01T10:06:32Z",
       "done": 185,
       "left": 29
     },
@@ -927,7 +978,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T15:25:58Z",
+      "pushed_at": "2026-12-02T15:26:30Z",
       "done": 139,
       "left": 37
     },
@@ -1064,11 +1115,20 @@
       "url": "https://github.com/tpt-solutions/tpt-construction",
       "description": "Modular Rust workspace of reusable, dual-licensed (MIT OR Apache-2.0) construction-industry libraries — BIM/IFC, estimating, scheduling, civil/earthwork, field execution, and digital twins.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "bim",
+        "civil-engineering",
+        "construction",
+        "estimating",
+        "ifc",
+        "quantity-takeoff",
+        "rust",
+        "wasm"
+      ],
       "stars": 1,
-      "pushed_at": "2026-09-27T10:43:51Z",
-      "done": 176,
-      "left": 18
+      "pushed_at": "2026-12-01T22:47:00Z",
+      "done": 280,
+      "left": 10
     },
     {
       "name": "tpt-control",
@@ -1279,7 +1339,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T06:34:34Z",
+      "pushed_at": "2026-12-02T06:34:17Z",
       "done": 238,
       "left": 6
     },
@@ -1477,7 +1537,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-24T07:06:20Z",
+      "pushed_at": "2026-12-04T19:10:32Z",
       "done": 148,
       "left": 2
     },
@@ -1509,7 +1569,7 @@
         "simulation"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-29T09:23:44Z",
+      "pushed_at": "2026-12-01T11:18:35Z",
       "done": 185,
       "left": 30
     },
@@ -1726,7 +1786,7 @@
         "thermodynamics"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-28T15:23:12Z",
+      "pushed_at": "2026-12-05T15:22:39Z",
       "done": 178,
       "left": 11
     },
@@ -1765,9 +1825,9 @@
         "rust"
       ],
       "stars": 10,
-      "pushed_at": "2026-11-25T17:19:39Z",
-      "done": 179,
-      "left": 53
+      "pushed_at": "2026-12-06T10:25:48Z",
+      "done": 234,
+      "left": 0
     },
     {
       "name": "tpt-eve",
@@ -1828,23 +1888,23 @@
       "name": "tpt-family-hub",
       "url": "https://github.com/tpt-solutions/tpt-family-hub",
       "description": "Local-first family hub PWA with dual modes: a Home Assistant/NAS relay when available, or pure peer-to-peer over WebRTC when not. Chat, lists, calendar, album and an E2EE vault. MIT OR Apache-2.0",
-      "language": null,
+      "language": "JavaScript",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T01:26:13Z",
-      "done": 0,
-      "left": 135
+      "pushed_at": "2026-12-04T01:38:22Z",
+      "done": 113,
+      "left": 22
     },
     {
       "name": "tpt-family-mesh",
       "url": "https://github.com/tpt-solutions/tpt-family-mesh",
       "description": "Multi-app family mesh over WebRTC: one multiplexed data channel for chat, lists, calendar, album and an E2EE vault. Rust/Wasm core, Yjs sync, Hub and P2P signaling. Dual-licensed MIT OR Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T01:30:24Z",
-      "done": 11,
-      "left": 164
+      "pushed_at": "2026-12-04T02:27:36Z",
+      "done": 56,
+      "left": 119
     },
     {
       "name": "tpt-farmer",
@@ -1885,7 +1945,7 @@
         "security-tools",
         "wireshark-alternative"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-09-24T15:55:00Z",
       "done": 113,
       "left": 2
@@ -2166,7 +2226,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-28T14:33:18Z",
+      "pushed_at": "2026-12-05T14:32:41Z",
       "done": 176,
       "left": 19
     },
@@ -2231,7 +2291,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-25T04:47:47Z",
+      "pushed_at": "2026-12-01T10:04:42Z",
       "done": 400,
       "left": 62
     },
@@ -2275,7 +2335,7 @@
         "tptir"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-10T05:53:25Z",
+      "pushed_at": "2026-11-30T20:14:31Z",
       "done": 302,
       "left": 9
     },
@@ -2338,12 +2398,12 @@
       "name": "tpt-helios",
       "url": "https://github.com/tpt-solutions/tpt-helios",
       "description": "Multiphysics digital-twin engine for high-energy laser systems, in pure Rust. Models pumping, thermal management, beam propagation, and laser-matter ablation for Earth and Space modes. MIT OR Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T00:43:23Z",
-      "done": 0,
-      "left": 108
+      "pushed_at": "2026-12-03T20:23:22Z",
+      "done": 37,
+      "left": 65
     },
     {
       "name": "tpt-helix",
@@ -2363,7 +2423,7 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-26T07:04:50Z",
+      "pushed_at": "2026-12-03T02:50:11Z",
       "done": 121,
       "left": 55
     },
@@ -2492,7 +2552,7 @@
       "name": "tpt-infrastructure-engineer",
       "url": "https://github.com/tpt-solutions/tpt-infrastructure-engineer",
       "description": "Open-source infrastructure engineering platform for civil engineers & project managers — 2D/3D drawing board, AI design generation, materials database, cost estimator, CPM scheduler & regulatory report builder.",
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [
         "ai",
         "civil-engineering",
@@ -2506,9 +2566,9 @@
         "react"
       ],
       "stars": 3,
-      "pushed_at": "2026-06-18T06:20:48Z",
-      "done": 0,
-      "left": 0
+      "pushed_at": "2026-12-03T19:11:01Z",
+      "done": 293,
+      "left": 63
     },
     {
       "name": "tpt-intellect",
@@ -2528,9 +2588,9 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T02:53:47Z",
-      "done": 68,
-      "left": 64
+      "pushed_at": "2026-11-29T21:31:45Z",
+      "done": 82,
+      "left": 49
     },
     {
       "name": "tpt-io-standards",
@@ -2594,7 +2654,7 @@
         "time-series",
         "vector-database"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-10-26T17:37:55Z",
       "done": 86,
       "left": 5
@@ -2657,7 +2717,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T10:35:13Z",
+      "pushed_at": "2026-12-04T10:00:02Z",
       "done": 149,
       "left": 7
     },
@@ -2709,7 +2769,7 @@
         "theorem-prover",
         "wasm"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-27T00:26:17Z",
       "done": 281,
       "left": 35
@@ -2797,7 +2857,7 @@
         "seccomp"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-23T12:53:32Z",
+      "pushed_at": "2026-12-01T11:11:51Z",
       "done": 189,
       "left": 20
     },
@@ -2882,7 +2942,7 @@
       "description": "Fail-closed, compile-time verification for Rust: AST-level refinement types, SMT (z3) and e-graph (egg) proofs. Zero runtime overhead.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-29T08:48:58Z",
       "done": 41,
       "left": 21
@@ -2945,7 +3005,7 @@
         "symbolic-math"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-24T18:42:33Z",
+      "pushed_at": "2026-11-30T23:46:32Z",
       "done": 541,
       "left": 1
     },
@@ -2998,9 +3058,16 @@
       "url": "https://github.com/tpt-solutions/tpt-media",
       "description": "A patent-free, clean-room media codec suite in Rust. Three purpose-built tiers each for audio and video (real-time, high-fidelity/archival, and edge/IoT), a custom lightweight .tpt container format, a CLI, a WASM browser player, and C FFI bindings. 100% public-domain DSP — no CABAC, no fractional-pixel interpolation, no SBR.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "audio-codec",
+        "codec",
+        "media",
+        "rust",
+        "video-codec",
+        "wasm"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-05T10:12:06Z",
+      "pushed_at": "2026-12-04T19:30:42Z",
       "done": 650,
       "left": 44
     },
@@ -3088,7 +3155,7 @@
         "scientific-computing"
       ],
       "stars": 0,
-      "pushed_at": "2025-09-20T23:06:54Z",
+      "pushed_at": "2026-12-06T01:01:33Z",
       "done": null,
       "left": null
     },
@@ -3174,7 +3241,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-10-17T03:33:27Z",
+      "pushed_at": "2026-12-05T03:33:02Z",
       "done": 76,
       "left": 40
     },
@@ -3359,22 +3426,34 @@
       "url": "https://github.com/tpt-solutions/tpt-nova-games",
       "description": "Game-domain extension for TPT Nova: input, audio, animation, UI, camera, character controllers, multiplayer, and game loop, all with hot-swappable drivers. MIT OR Apache-2.0.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "ecs",
+        "game-development",
+        "game-engine",
+        "game-library",
+        "rust",
+        "wasm"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-28T18:25:33Z",
-      "done": 113,
-      "left": 13
+      "pushed_at": "2026-12-04T19:41:10Z",
+      "done": 124,
+      "left": 2
     },
     {
       "name": "tpt-nova-sim",
       "url": "https://github.com/tpt-solutions/tpt-nova-sim",
       "description": "Simulation domain extension for tpt-nova: deterministic rewindable time, synthetic sensors (LiDAR, camera, IMU), bit-exact replay, Gymnasium-compatible RL agents, and real-world dataset binding. Rust, hot-swappable drivers. MIT OR Apache-2.0.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "robotics",
+        "rust",
+        "simulation",
+        "wasm"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-18T18:09:23Z",
-      "done": 0,
-      "left": 58
+      "pushed_at": "2026-12-05T12:01:32Z",
+      "done": 50,
+      "left": 8
     },
     {
       "name": "tpt-nova-viz",
@@ -3397,6 +3476,17 @@
       "pushed_at": "2026-07-13T11:19:40Z",
       "done": 0,
       "left": 0
+    },
+    {
+      "name": "tpt-ocr",
+      "url": "https://github.com/tpt-solutions/tpt-ocr",
+      "description": "Pure-Rust OCR engine: no_std core, zero-copy images, clean-room CRNN/CTC recognition, MIT OR Apache-2.0.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-11-29T11:31:45Z",
+      "done": 2,
+      "left": 52
     },
     {
       "name": "tpt-odyssey",
@@ -3471,7 +3561,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-28T15:53:05Z",
+      "pushed_at": "2026-12-05T15:52:20Z",
       "done": 111,
       "left": 12
     },
@@ -3546,8 +3636,8 @@
         "self-hosted",
         "stripe-alternative"
       ],
-      "stars": 4,
-      "pushed_at": "2026-11-26T02:18:19Z",
+      "stars": 5,
+      "pushed_at": "2026-12-03T12:57:03Z",
       "done": 58,
       "left": 3
     },
@@ -3556,11 +3646,18 @@
       "url": "https://github.com/tpt-solutions/tpt-pdf",
       "description": "Pure-Rust PDF processing library — layout-aware extraction, pixel-perfect rendering, and PDF generation with zero-copyleft dependencies. Dual-licensed MIT/Apache-2.0.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "pdf",
+        "pdf-generation",
+        "pdf-parser",
+        "pdf-renderer",
+        "rust",
+        "wasm"
+      ],
       "stars": 0,
-      "pushed_at": "2026-09-04T03:24:54Z",
-      "done": 155,
-      "left": 9
+      "pushed_at": "2026-12-03T23:26:43Z",
+      "done": 174,
+      "left": 4
     },
     {
       "name": "tpt-perception",
@@ -3851,9 +3948,9 @@
         "z3"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-27T02:54:01Z",
-      "done": 84,
-      "left": 51
+      "pushed_at": "2026-11-29T21:31:33Z",
+      "done": 90,
+      "left": 45
     },
     {
       "name": "tpt-proto",
@@ -3902,7 +3999,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-22T13:05:33Z",
+      "pushed_at": "2026-11-29T13:05:28Z",
       "done": 153,
       "left": 13
     },
@@ -3968,7 +4065,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-24T01:35:15Z",
+      "pushed_at": "2026-12-01T10:09:16Z",
       "done": 115,
       "left": 0
     },
@@ -4034,7 +4131,7 @@
       "language": "Python",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-29T10:52:30Z",
+      "pushed_at": "2026-11-29T10:52:55Z",
       "done": null,
       "left": null
     },
@@ -4181,7 +4278,7 @@
         "ruc"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-24T04:35:32Z",
+      "pushed_at": "2026-12-01T04:43:54Z",
       "done": 154,
       "left": 47
     },
@@ -4235,7 +4332,7 @@
       "description": "MIR-native dependent type system and formal verification tool for Rust: verifies Rust's actual execution model directly via stable_mir, using e-graphs (egg) for proof automation with an SMT (z3) fallback.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-09-11T00:06:13Z",
       "done": 77,
       "left": 7
@@ -4319,7 +4416,7 @@
         "tomography"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-22T10:54:03Z",
+      "pushed_at": "2026-12-06T10:52:35Z",
       "done": 201,
       "left": 1
     },
@@ -4451,11 +4548,20 @@
       "url": "https://github.com/tpt-solutions/tpt-shatter",
       "description": "Breach-tolerant data security for Rust without payload encryption: field-level fragmentation across isolated vaults, RAM-only reassembly, short-lived capability tokens, canary decoys and anonymized analytics. Built on tpt-keystone-db and tpt-strata. MIT OR Apache-2.0.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "canary-tokens",
+        "capability-based-security",
+        "confidentiality",
+        "data-fragmentation",
+        "honeytoken",
+        "k-anonymity",
+        "rust",
+        "security"
+      ],
       "stars": 0,
-      "pushed_at": "2026-10-16T05:19:21Z",
-      "done": 144,
-      "left": 70
+      "pushed_at": "2026-12-04T12:55:09Z",
+      "done": 147,
+      "left": 67
     },
     {
       "name": "tpt-shell",
@@ -4472,9 +4578,9 @@
         "wkwebview"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-29T00:19:37Z",
-      "done": 326,
-      "left": 199
+      "pushed_at": "2026-11-30T19:08:55Z",
+      "done": 328,
+      "left": 198
     },
     {
       "name": "tpt-shipyard",
@@ -4570,9 +4676,9 @@
         "solver"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-27T02:48:26Z",
-      "done": 81,
-      "left": 2
+      "pushed_at": "2026-12-01T01:34:58Z",
+      "done": 109,
+      "left": 7
     },
     {
       "name": "tpt-soma",
@@ -4720,7 +4826,7 @@
       "description": "Zero-copy streaming ETL engine in pure Rust — processes files of any size in constant memory via chunked columnar pipelines, with native Python and JavaScript bindings.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-29T04:12:49Z",
       "done": 224,
       "left": 2
@@ -4830,8 +4936,8 @@
       "description": "Pure-Rust, solver-agnostic suite of large-scale, network-aware, and discrete mathematical optimization crates — MILP, MINLP, network flow / OPF, constraint programming, metaheuristics, multi-objective, robust/stochastic, and decomposition (Benders, Dantzig-Wolfe, column generation). Bridges tpt-math and Tier 2 domain repos.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
-      "pushed_at": "2026-11-02T02:19:16Z",
+      "stars": 1,
+      "pushed_at": "2026-12-03T02:09:46Z",
       "done": 343,
       "left": 52
     },
@@ -5102,7 +5208,7 @@
         "svelte",
         "tauri"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-07-24T11:03:12Z",
       "done": 68,
       "left": 0
@@ -5147,7 +5253,7 @@
         "transit"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-28T12:26:46Z",
+      "pushed_at": "2026-12-05T13:28:05Z",
       "done": null,
       "left": null
     },
@@ -5198,7 +5304,7 @@
         "usb"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-22T12:23:35Z",
+      "pushed_at": "2026-11-29T12:23:37Z",
       "done": 107,
       "left": 23
     },
@@ -5239,8 +5345,8 @@
         "vulkan"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-29T00:02:53Z",
-      "done": 109,
+      "pushed_at": "2026-12-04T13:10:22Z",
+      "done": 110,
       "left": 13
     },
     {
@@ -5267,7 +5373,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-26T00:44:28Z",
+      "pushed_at": "2026-12-03T12:58:26Z",
       "done": 225,
       "left": 6
     },
@@ -5300,7 +5406,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-11-26T16:25:01Z",
+      "pushed_at": "2026-12-03T23:27:52Z",
       "done": 158,
       "left": 3
     },
@@ -5311,7 +5417,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T10:24:36Z",
+      "pushed_at": "2026-12-04T10:23:54Z",
       "done": 193,
       "left": 6
     },
@@ -5338,8 +5444,8 @@
       "left": 57
     },
     {
-      "name": "tpt-vpp",
-      "url": "https://github.com/tpt-solutions/tpt-vpp",
+      "name": "tpt-vpp-nz",
+      "url": "https://github.com/tpt-solutions/tpt-vpp-nz",
       "description": "Open-source agentic energy arbitrage: deterministic, auditable battery and EV charging against real-time NZ wholesale prices. Rust. MIT/Apache-2.0.",
       "language": null,
       "topics": [],
@@ -5692,7 +5798,7 @@
         "windowing"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-27T09:08:21Z",
+      "pushed_at": "2026-12-04T00:36:01Z",
       "done": 97,
       "left": 11
     },

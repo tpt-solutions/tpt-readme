@@ -13,13 +13,13 @@
 ## Overall progress
 
 <!-- PROGRESS:START -->
-**42,438 of 51,671 tasks complete — 82.1%** `████████████████░░░░`
+**43,644 of 53,100 tasks complete — 82.2%** `████████████████░░░░`
 
 | Completed | Remaining | Total | Repos tracked | Repos with no `todo.md` |
 |---:|---:|---:|---:|---:|
-| 42,438 | 9,233 | 51,671 | 369 | 27 |
+| 43,644 | 9,456 | 53,100 | 375 | 26 |
 
-<sub>Counted from `- [x]` / `- [ ]` checkboxes in each repo's `todo.md`. Updated 2026-11-29 (UTC).</sub>
+<sub>Counted from `- [x]` / `- [ ]` checkboxes in each repo's `todo.md`. Updated 2026-12-06 (UTC).</sub>
 
 <details><summary>Per-repo progress</summary>
 
@@ -36,6 +36,7 @@
 | [tpt-eidos](https://github.com/tpt-solutions/tpt-eidos) | 90 | 0 | `██████████` 100% |
 | [tpt-email-provider](https://github.com/tpt-solutions/tpt-email-provider) | 182 | 0 | `██████████` 100% |
 | [tpt-embedded-core](https://github.com/tpt-solutions/tpt-embedded-core) | 164 | 0 | `██████████` 100% |
+| [tpt-erp-rust](https://github.com/tpt-solutions/tpt-erp-rust) | 234 | 0 | `██████████` 100% |
 | [tpt-focus](https://github.com/tpt-solutions/tpt-focus) | 58 | 0 | `██████████` 100% |
 | [tpt-library](https://github.com/tpt-solutions/tpt-library) | 378 | 0 | `██████████` 100% |
 | [tpt-locus](https://github.com/tpt-solutions/tpt-locus) | 66 | 0 | `██████████` 100% |
@@ -78,6 +79,7 @@
 | [tpt-lexregion](https://github.com/tpt-solutions/tpt-lexregion) | 68 | 1 | `██████████` 99% |
 | [tpt-zero-bytes](https://github.com/tpt-solutions/tpt-zero-bytes) | 68 | 1 | `██████████` 99% |
 | [tpt-nexus](https://github.com/tpt-solutions/tpt-nexus) | 133 | 2 | `██████████` 99% |
+| [tpt-nova-games](https://github.com/tpt-solutions/tpt-nova-games) | 124 | 2 | `██████████` 98% |
 | [tpt-relay](https://github.com/tpt-solutions/tpt-relay) | 62 | 1 | `██████████` 98% |
 | [tpt-barcode](https://github.com/tpt-solutions/tpt-barcode) | 116 | 2 | `██████████` 98% |
 | [tpt-fathom](https://github.com/tpt-solutions/tpt-fathom) | 113 | 2 | `██████████` 98% |
@@ -91,11 +93,11 @@
 | [tpt-linux-hw](https://github.com/tpt-solutions/tpt-linux-hw) | 93 | 2 | `██████████` 98% |
 | [tpt-text](https://github.com/tpt-solutions/tpt-text) | 92 | 2 | `██████████` 98% |
 | [tpt-acoustics](https://github.com/tpt-solutions/tpt-acoustics) | 134 | 3 | `██████████` 98% |
+| [tpt-pdf](https://github.com/tpt-solutions/tpt-pdf) | 174 | 4 | `██████████` 98% |
 | [tpt-symbolic](https://github.com/tpt-solutions/tpt-symbolic) | 130 | 3 | `██████████` 98% |
 | [tpt-netmon](https://github.com/tpt-solutions/tpt-netmon) | 86 | 2 | `██████████` 98% |
 | [tpt-appfront](https://github.com/tpt-solutions/tpt-appfront) | 249 | 6 | `██████████` 98% |
 | [tpt-av-control](https://github.com/tpt-solutions/tpt-av-control) | 123 | 3 | `██████████` 98% |
-| [tpt-solver](https://github.com/tpt-solutions/tpt-solver) | 81 | 2 | `██████████` 98% |
 | [tpt-data-parsers](https://github.com/tpt-solutions/tpt-data-parsers) | 238 | 6 | `██████████` 98% |
 | [tpt-torus](https://github.com/tpt-solutions/tpt-torus) | 118 | 3 | `██████████` 98% |
 | [tpt-workflow](https://github.com/tpt-solutions/tpt-workflow) | 39 | 1 | `██████████` 98% |
@@ -114,6 +116,7 @@
 | [tpt-ai-agents](https://github.com/tpt-solutions/tpt-ai-agents) | 94 | 3 | `██████████` 97% |
 | [tpt-energy](https://github.com/tpt-solutions/tpt-energy) | 232 | 8 | `██████████` 97% |
 | [tpt-openledger](https://github.com/tpt-solutions/tpt-openledger) | 143 | 5 | `██████████` 97% |
+| [tpt-construction](https://github.com/tpt-solutions/tpt-construction) | 280 | 10 | `██████████` 97% |
 | [tpt-control](https://github.com/tpt-solutions/tpt-control) | 53 | 2 | `██████████` 96% |
 | [tpt-model](https://github.com/tpt-solutions/tpt-model) | 104 | 4 | `██████████` 96% |
 | [tpt-microlog](https://github.com/tpt-solutions/tpt-microlog) | 154 | 6 | `██████████` 96% |
@@ -157,7 +160,6 @@
 | [tpt-formal-lab](https://github.com/tpt-solutions/tpt-formal-lab) | 244 | 14 | `█████████░` 95% |
 | [tpt-linux2026](https://github.com/tpt-solutions/tpt-linux2026) | 138 | 8 | `█████████░` 95% |
 | [tpt-local-ai](https://github.com/tpt-solutions/tpt-local-ai) | 138 | 8 | `█████████░` 95% |
-| [tpt-pdf](https://github.com/tpt-solutions/tpt-pdf) | 155 | 9 | `█████████░` 95% |
 | [tpt-keystone-db](https://github.com/tpt-solutions/tpt-keystone-db) | 86 | 5 | `█████████░` 95% |
 | [tpt-foundryos](https://github.com/tpt-solutions/tpt-foundryos) | 102 | 6 | `█████████░` 94% |
 | [tpt-chrysalis](https://github.com/tpt-solutions/tpt-chrysalis) | 82 | 5 | `█████████░` 94% |
@@ -167,6 +169,7 @@
 | [tpt-engineering](https://github.com/tpt-solutions/tpt-engineering) | 178 | 11 | `█████████░` 94% |
 | [tpt-canvas](https://github.com/tpt-solutions/tpt-canvas) | 112 | 7 | `█████████░` 94% |
 | [tpt-xml](https://github.com/tpt-solutions/tpt-xml) | 78 | 5 | `█████████░` 94% |
+| [tpt-solver](https://github.com/tpt-solutions/tpt-solver) | 109 | 7 | `█████████░` 94% |
 | [tpt-crucible-py](https://github.com/tpt-solutions/tpt-crucible-py) | 580 | 38 | `█████████░` 94% |
 | [tpt-intellect](https://github.com/tpt-solutions/tpt-intellect) | 212 | 14 | `█████████░` 94% |
 | [tpt-swarm](https://github.com/tpt-solutions/tpt-swarm) | 121 | 8 | `█████████░` 94% |
@@ -202,7 +205,6 @@
 | [tpt-primitives](https://github.com/tpt-solutions/tpt-primitives) | 99 | 10 | `█████████░` 91% |
 | [tpt-strategygraph](https://github.com/tpt-solutions/tpt-strategygraph) | 118 | 12 | `█████████░` 91% |
 | [tpt-w-macro](https://github.com/tpt-solutions/tpt-w-macro) | 49 | 5 | `█████████░` 91% |
-| [tpt-construction](https://github.com/tpt-solutions/tpt-construction) | 176 | 18 | `█████████░` 91% |
 | [tpt-biocad](https://github.com/tpt-solutions/tpt-biocad) | 58 | 6 | `█████████░` 91% |
 | [tpt-equinox](https://github.com/tpt-solutions/tpt-equinox) | 48 | 5 | `█████████░` 91% |
 | [tpt-explorer](https://github.com/tpt-solutions/tpt-explorer) | 86 | 9 | `█████████░` 91% |
@@ -218,12 +220,11 @@
 | [tpt-layout](https://github.com/tpt-solutions/tpt-layout) | 124 | 14 | `█████████░` 90% |
 | [tpt-window](https://github.com/tpt-solutions/tpt-window) | 97 | 11 | `█████████░` 90% |
 | [tpt-perception](https://github.com/tpt-solutions/tpt-perception) | 105 | 12 | `█████████░` 90% |
-| [tpt-nova-games](https://github.com/tpt-solutions/tpt-nova-games) | 113 | 13 | `█████████░` 90% |
 | [tpt-agriculture](https://github.com/tpt-solutions/tpt-agriculture) | 155 | 18 | `█████████░` 90% |
 | [tpt-crypto](https://github.com/tpt-solutions/tpt-crypto) | 179 | 21 | `█████████░` 90% |
+| [tpt-vectis](https://github.com/tpt-solutions/tpt-vectis) | 110 | 13 | `█████████░` 89% |
 | [tpt-soma](https://github.com/tpt-solutions/tpt-soma) | 143 | 17 | `█████████░` 89% |
 | [tpt-argus](https://github.com/tpt-solutions/tpt-argus) | 126 | 15 | `█████████░` 89% |
-| [tpt-vectis](https://github.com/tpt-solutions/tpt-vectis) | 109 | 13 | `█████████░` 89% |
 | [tpt-dynamo](https://github.com/tpt-solutions/tpt-dynamo) | 50 | 6 | `█████████░` 89% |
 | [tpt-aero](https://github.com/tpt-solutions/tpt-aero) | 183 | 22 | `█████████░` 89% |
 | [tpt-replicate](https://github.com/tpt-solutions/tpt-replicate) | 91 | 11 | `█████████░` 89% |
@@ -255,6 +256,7 @@
 | [tpt-protocol4](https://github.com/tpt-solutions/tpt-protocol4) | 83 | 13 | `█████████░` 86% |
 | [tpt-bio](https://github.com/tpt-solutions/tpt-bio) | 185 | 29 | `█████████░` 86% |
 | [tpt-terminal-ui](https://github.com/tpt-solutions/tpt-terminal-ui) | 76 | 12 | `█████████░` 86% |
+| [tpt-nova-sim](https://github.com/tpt-solutions/tpt-nova-sim) | 50 | 8 | `█████████░` 86% |
 | [tpt-dynamics](https://github.com/tpt-solutions/tpt-dynamics) | 185 | 30 | `█████████░` 86% |
 | [tpt-agent-cli](https://github.com/tpt-solutions/tpt-agent-cli) | 49 | 8 | `█████████░` 86% |
 | [tpt-capsec](https://github.com/tpt-solutions/tpt-capsec) | 98 | 16 | `█████████░` 86% |
@@ -267,12 +269,15 @@
 | [tpt-flow](https://github.com/tpt-solutions/tpt-flow) | 112 | 21 | `████████░░` 84% |
 | [tpt-construct](https://github.com/tpt-solutions/tpt-construct) | 69 | 13 | `████████░░` 84% |
 | [tpt-conduit](https://github.com/tpt-solutions/tpt-conduit) | 42 | 8 | `████████░░` 84% |
+| [tpt-family-hub](https://github.com/tpt-solutions/tpt-family-hub) | 113 | 22 | `████████░░` 84% |
 | [tpt-rust7](https://github.com/tpt-solutions/tpt-rust7) | 35 | 7 | `████████░░` 83% |
 | [tpt-farmer](https://github.com/tpt-solutions/tpt-farmer) | 39 | 8 | `████████░░` 83% |
 | [tpt-diskview](https://github.com/tpt-solutions/tpt-diskview) | 42 | 9 | `████████░░` 82% |
 | [tpt-usb-rescue](https://github.com/tpt-solutions/tpt-usb-rescue) | 107 | 23 | `████████░░` 82% |
+| [tpt-infrastructure-engineer](https://github.com/tpt-solutions/tpt-infrastructure-engineer) | 293 | 63 | `████████░░` 82% |
 | [tpt-kernel](https://github.com/tpt-solutions/tpt-kernel) | 77 | 17 | `████████░░` 82% |
 | [tpt-asn1](https://github.com/tpt-solutions/tpt-asn1) | 140 | 31 | `████████░░` 82% |
+| [tpt-app-bim](https://github.com/tpt-solutions/tpt-app-bim) | 172 | 39 | `████████░░` 82% |
 | [tpt-av](https://github.com/tpt-solutions/tpt-av) | 81 | 19 | `████████░░` 81% |
 | [tpt-homestack](https://github.com/tpt-solutions/tpt-homestack) | 194 | 46 | `████████░░` 81% |
 | [tpt-aegis](https://github.com/tpt-solutions/tpt-aegis) | 105 | 25 | `████████░░` 81% |
@@ -300,7 +305,6 @@
 | [tpt-finder](https://github.com/tpt-solutions/tpt-finder) | 73 | 21 | `████████░░` 78% |
 | [tpt-lexicon](https://github.com/tpt-solutions/tpt-lexicon) | 72 | 21 | `████████░░` 77% |
 | [tpt-neuron](https://github.com/tpt-solutions/tpt-neuron) | 48 | 14 | `████████░░` 77% |
-| [tpt-erp-rust](https://github.com/tpt-solutions/tpt-erp-rust) | 179 | 53 | `████████░░` 77% |
 | [tpt-e-wasm](https://github.com/tpt-solutions/tpt-e-wasm) | 47 | 14 | `████████░░` 77% |
 | [tpt-moira](https://github.com/tpt-solutions/tpt-moira) | 104 | 31 | `████████░░` 77% |
 | [tpt-mesh](https://github.com/tpt-solutions/tpt-mesh) | 199 | 60 | `████████░░` 77% |
@@ -323,9 +327,11 @@
 | [tpt-formal](https://github.com/tpt-solutions/tpt-formal) | 131 | 55 | `███████░░░` 70% |
 | [tpt-rfc](https://github.com/tpt-solutions/tpt-rfc) | 242 | 106 | `███████░░░` 70% |
 | [tpt-planetary](https://github.com/tpt-solutions/tpt-planetary) | 143 | 63 | `███████░░░` 69% |
+| [tpt-app-bim-qto](https://github.com/tpt-solutions/tpt-app-bim-qto) | 165 | 74 | `███████░░░` 69% |
 | [tpt-helix](https://github.com/tpt-solutions/tpt-helix) | 121 | 55 | `███████░░░` 69% |
+| [tpt-shatter](https://github.com/tpt-solutions/tpt-shatter) | 147 | 67 | `███████░░░` 69% |
 | [tpt-sensetel](https://github.com/tpt-solutions/tpt-sensetel) | 35 | 17 | `███████░░░` 67% |
-| [tpt-shatter](https://github.com/tpt-solutions/tpt-shatter) | 144 | 70 | `███████░░░` 67% |
+| [tpt-proof](https://github.com/tpt-solutions/tpt-proof) | 90 | 45 | `███████░░░` 67% |
 | [tpt-w-vault](https://github.com/tpt-solutions/tpt-w-vault) | 52 | 26 | `███████░░░` 67% |
 | [tpt-virtual](https://github.com/tpt-solutions/tpt-virtual) | 99 | 50 | `███████░░░` 66% |
 | [tpt-logos](https://github.com/tpt-solutions/tpt-logos) | 41 | 21 | `███████░░░` 66% |
@@ -336,10 +342,10 @@
 | [tpt-building-designer](https://github.com/tpt-solutions/tpt-building-designer) | 32 | 18 | `██████░░░░` 64% |
 | [tpt-statera](https://github.com/tpt-solutions/tpt-statera) | 47 | 27 | `██████░░░░` 64% |
 | [tpt-ignis](https://github.com/tpt-solutions/tpt-ignis) | 22 | 13 | `██████░░░░` 63% |
+| [tpt-invariant](https://github.com/tpt-solutions/tpt-invariant) | 82 | 49 | `██████░░░░` 63% |
 | [tpt-kinetix](https://github.com/tpt-solutions/tpt-kinetix) | 5 | 3 | `██████░░░░` 62% |
-| [tpt-proof](https://github.com/tpt-solutions/tpt-proof) | 84 | 51 | `██████░░░░` 62% |
+| [tpt-shell](https://github.com/tpt-solutions/tpt-shell) | 328 | 198 | `██████░░░░` 62% |
 | [tpt-warden](https://github.com/tpt-solutions/tpt-warden) | 41 | 25 | `██████░░░░` 62% |
-| [tpt-shell](https://github.com/tpt-solutions/tpt-shell) | 326 | 199 | `██████░░░░` 62% |
 | [tpt-w-monitor](https://github.com/tpt-solutions/tpt-w-monitor) | 57 | 37 | `██████░░░░` 61% |
 | [tpt-w-sync](https://github.com/tpt-solutions/tpt-w-sync) | 56 | 38 | `██████░░░░` 60% |
 | [tpt-morph](https://github.com/tpt-solutions/tpt-morph) | 35 | 24 | `██████░░░░` 59% |
@@ -348,22 +354,25 @@
 | [tpt-certus](https://github.com/tpt-solutions/tpt-certus) | 41 | 32 | `██████░░░░` 56% |
 | [tpt-portus](https://github.com/tpt-solutions/tpt-portus) | 41 | 32 | `██████░░░░` 56% |
 | [tpt-mathica](https://github.com/tpt-solutions/tpt-mathica) | 21 | 17 | `██████░░░░` 55% |
-| [tpt-invariant](https://github.com/tpt-solutions/tpt-invariant) | 68 | 64 | `█████░░░░░` 52% |
 | [tpt-compute](https://github.com/tpt-solutions/tpt-compute) | 28 | 29 | `█████░░░░░` 49% |
 | [tpt-augur](https://github.com/tpt-solutions/tpt-augur) | 59 | 75 | `████░░░░░░` 44% |
 | [tpt-pantheon](https://github.com/tpt-solutions/tpt-pantheon) | 23 | 30 | `████░░░░░░` 43% |
 | [tpt-teleop-urban](https://github.com/tpt-solutions/tpt-teleop-urban) | 46 | 61 | `████░░░░░░` 43% |
 | [tpt-hearth](https://github.com/tpt-solutions/tpt-hearth) | 92 | 144 | `████░░░░░░` 39% |
 | [tpt-power-utility](https://github.com/tpt-solutions/tpt-power-utility) | 105 | 183 | `████░░░░░░` 36% |
+| [tpt-helios](https://github.com/tpt-solutions/tpt-helios) | 37 | 65 | `████░░░░░░` 36% |
 | [tpt-w-env](https://github.com/tpt-solutions/tpt-w-env) | 31 | 57 | `████░░░░░░` 35% |
 | [tpt-crypto-rustls](https://github.com/tpt-solutions/tpt-crypto-rustls) | 4 | 8 | `███░░░░░░░` 33% |
+| [tpt-family-mesh](https://github.com/tpt-solutions/tpt-family-mesh) | 56 | 119 | `███░░░░░░░` 32% |
 | [tpt-agripod](https://github.com/tpt-solutions/tpt-agripod) | 44 | 103 | `███░░░░░░░` 30% |
 | [tpt-mathr](https://github.com/tpt-solutions/tpt-mathr) | 43 | 129 | `██░░░░░░░░` 25% |
+| [tpt-app-erp-rust](https://github.com/tpt-solutions/tpt-app-erp-rust) | 82 | 262 | `██░░░░░░░░` 24% |
 | [tpt-matrix](https://github.com/tpt-solutions/tpt-matrix) | 13 | 96 | `█░░░░░░░░░` 12% |
 | [tpt-vox](https://github.com/tpt-solutions/tpt-vox) | 5 | 57 | `█░░░░░░░░░` 8% |
-| [tpt-family-mesh](https://github.com/tpt-solutions/tpt-family-mesh) | 11 | 164 | `█░░░░░░░░░` 6% |
 | [tpt-ms-vs](https://github.com/tpt-solutions/tpt-ms-vs) | 5 | 92 | `█░░░░░░░░░` 5% |
+| [tpt-agora](https://github.com/tpt-solutions/tpt-agora) | 4 | 81 | `░░░░░░░░░░` 5% |
 | [tpt-genesis](https://github.com/tpt-solutions/tpt-genesis) | 5 | 120 | `░░░░░░░░░░` 4% |
+| [tpt-ocr](https://github.com/tpt-solutions/tpt-ocr) | 2 | 52 | `░░░░░░░░░░` 4% |
 | [tpt-conductor](https://github.com/tpt-solutions/tpt-conductor) | 2 | 56 | `░░░░░░░░░░` 3% |
 | [tpt-praxis](https://github.com/tpt-solutions/tpt-praxis) | 4 | 113 | `░░░░░░░░░░` 3% |
 | [tpt-fat32](https://github.com/tpt-solutions/tpt-fat32) | 2 | 68 | `░░░░░░░░░░` 3% |
@@ -378,22 +387,19 @@
 | [tpt-convoy](https://github.com/tpt-solutions/tpt-convoy) | 0 | 32 | `░░░░░░░░░░` 0% |
 | [tpt-dir](https://github.com/tpt-solutions/tpt-dir) | 0 | 86 | `░░░░░░░░░░` 0% |
 | [tpt-episteme](https://github.com/tpt-solutions/tpt-episteme) | 0 | 38 | `░░░░░░░░░░` 0% |
-| [tpt-family-hub](https://github.com/tpt-solutions/tpt-family-hub) | 0 | 135 | `░░░░░░░░░░` 0% |
 | [tpt-glide](https://github.com/tpt-solutions/tpt-glide) | 0 | 59 | `░░░░░░░░░░` 0% |
-| [tpt-helios](https://github.com/tpt-solutions/tpt-helios) | 0 | 108 | `░░░░░░░░░░` 0% |
 | [tpt-ichnos](https://github.com/tpt-solutions/tpt-ichnos) | 0 | 61 | `░░░░░░░░░░` 0% |
 | [tpt-imaging](https://github.com/tpt-solutions/tpt-imaging) | 0 | 220 | `░░░░░░░░░░` 0% |
 | [tpt-l-riscv](https://github.com/tpt-solutions/tpt-l-riscv) | 0 | 130 | `░░░░░░░░░░` 0% |
 | [tpt-logic](https://github.com/tpt-solutions/tpt-logic) | 0 | 75 | `░░░░░░░░░░` 0% |
 | [tpt-methuselah](https://github.com/tpt-solutions/tpt-methuselah) | 0 | 75 | `░░░░░░░░░░` 0% |
 | [tpt-molecule](https://github.com/tpt-solutions/tpt-molecule) | 0 | 148 | `░░░░░░░░░░` 0% |
-| [tpt-nova-sim](https://github.com/tpt-solutions/tpt-nova-sim) | 0 | 58 | `░░░░░░░░░░` 0% |
 | [tpt-prism](https://github.com/tpt-solutions/tpt-prism) | 0 | 92 | `░░░░░░░░░░` 0% |
 | [tpt-somatic](https://github.com/tpt-solutions/tpt-somatic) | 0 | 134 | `░░░░░░░░░░` 0% |
 | [tpt-tachyon](https://github.com/tpt-solutions/tpt-tachyon) | 0 | 209 | `░░░░░░░░░░` 0% |
 | [tpt-thermal-grid](https://github.com/tpt-solutions/tpt-thermal-grid) | 0 | 159 | `░░░░░░░░░░` 0% |
 | [tpt-vfx](https://github.com/tpt-solutions/tpt-vfx) | 0 | 68 | `░░░░░░░░░░` 0% |
-| [tpt-vpp](https://github.com/tpt-solutions/tpt-vpp) | 0 | 157 | `░░░░░░░░░░` 0% |
+| [tpt-vpp-nz](https://github.com/tpt-solutions/tpt-vpp-nz) | 0 | 157 | `░░░░░░░░░░` 0% |
 
 </details>
 
@@ -405,9 +411,9 @@
 
 </details>
 
-<details><summary><code>todo.md</code> has no checkboxes (8)</summary>
+<details><summary><code>todo.md</code> has no checkboxes (7)</summary>
 
-[tpt-emergency](https://github.com/tpt-solutions/tpt-emergency), [tpt-hermes](https://github.com/tpt-solutions/tpt-hermes), [tpt-infrastructure-engineer](https://github.com/tpt-solutions/tpt-infrastructure-engineer), [tpt-novacore](https://github.com/tpt-solutions/tpt-novacore), [tpt-protocol5](https://github.com/tpt-solutions/tpt-protocol5), [tpt-spectra](https://github.com/tpt-solutions/tpt-spectra), [tpt-teleop-marine](https://github.com/tpt-solutions/tpt-teleop-marine), [tpt-will-estate-nz](https://github.com/tpt-solutions/tpt-will-estate-nz)
+[tpt-emergency](https://github.com/tpt-solutions/tpt-emergency), [tpt-hermes](https://github.com/tpt-solutions/tpt-hermes), [tpt-novacore](https://github.com/tpt-solutions/tpt-novacore), [tpt-protocol5](https://github.com/tpt-solutions/tpt-protocol5), [tpt-spectra](https://github.com/tpt-solutions/tpt-spectra), [tpt-teleop-marine](https://github.com/tpt-solutions/tpt-teleop-marine), [tpt-will-estate-nz](https://github.com/tpt-solutions/tpt-will-estate-nz)
 
 </details>
 
@@ -548,7 +554,7 @@ The "prove it" layer: contracts, refinement/dependent types, solvers, and capabi
 | [tpt-rustir](https://github.com/tpt-solutions/tpt-rustir)<!--s--> 🚧 91%<!--/s--> | MIR-native dependent types via `stable_mir` |
 | [tpt-pulse](https://github.com/tpt-solutions/tpt-pulse)<!--s--> 🚧 92%<!--/s--> | Session-typed channels and compile-time reactive signals |
 | [tpt-capsec](https://github.com/tpt-solutions/tpt-capsec)<!--s--> 🚧 85%<!--/s--> | Compile-time capability-based security |
-| [tpt-solver](https://github.com/tpt-solutions/tpt-solver)<!--s--> 🚧 97%<!--/s--> | SAT / SMT / constraint solvers with certificate-checked results |
+| [tpt-solver](https://github.com/tpt-solutions/tpt-solver)<!--s--> 🚧 93%<!--/s--> | SAT / SMT / constraint solvers with certificate-checked results |
 | [tpt-systems-optimisation](https://github.com/tpt-solutions/tpt-systems-optimisation)<!--s--> 🚧 86%<!--/s--> | MILP, MINLP, network flow, constraint programming |
 | [tpt-mathica](https://github.com/tpt-solutions/tpt-mathica)<!--s--> 🚧 55%<!--/s--> | Proof kernel, counterexample search, conjecture generation |
 | [tpt-syntaxis](https://github.com/tpt-solutions/tpt-syntaxis)<!--s--> 🚧 93%<!--/s--> | Rust + Lean 4 theorem discovery and verification |
@@ -564,7 +570,7 @@ The "prove it" layer: contracts, refinement/dependent types, solvers, and capabi
 | [tpt-nexus](https://github.com/tpt-solutions/tpt-nexus)<!--s--> 🚧 98%<!--/s--> | Integration harness for verified codegen and the capability kernel |
 | [tpt-rust1](https://github.com/tpt-solutions/tpt-rust1)<!--s--> 🚧 97%<!--/s--> | Hardening suite: ZK receipts, Wasm capability sandbox, typestate hardware |
 | [tpt-episteme](https://github.com/tpt-solutions/tpt-episteme)<!--s--> ⏳ 0%<!--/s--> | Autonomous Lean 4 prover: a cloud LLM suggests tactics, the Lean REPL checks each one, with a hard monthly spend limit |
-| [tpt-invariant](https://github.com/tpt-solutions/tpt-invariant)<!--s--> 🚧 51%<!--/s--> | Pure-Rust verifier for `#[requires]`, `#[ensures]` and `invariant!` contracts, with no Z3 or FFI |
+| [tpt-invariant](https://github.com/tpt-solutions/tpt-invariant)<!--s--> 🚧 62%<!--/s--> | Pure-Rust verifier for `#[requires]`, `#[ensures]` and `invariant!` contracts, with no Z3 or FFI |
 | [tpt-lean](https://github.com/tpt-solutions/tpt-lean)<!--s--> 🚧 88%<!--/s--> | Fast Rust toolbox, JSON-RPC API, MCP server and C FFI layer for Lean 4 |
 | [tpt-logic](https://github.com/tpt-solutions/tpt-logic)<!--s--> ⏳ 0%<!--/s--> | Zero-dependency neuro-symbolic verifier: ML outputs are proved against QF_LRA safety contracts before any action runs |
 | [tpt-logos](https://github.com/tpt-solutions/tpt-logos)<!--s--> 🚧 66%<!--/s--> | Fail-closed compile-time verification for Rust: AST-level refinement types with SMT and e-graph proofs |
@@ -720,12 +726,12 @@ A capability-based microkernel written in Rust, permissively licensed.
 | [tpt-av-sync](https://github.com/tpt-solutions/tpt-av-sync)<!--s--> 🚧 95%<!--/s--> · [av-control](https://github.com/tpt-solutions/tpt-av-control)<!--s--> 🚧 97%<!--/s--> · [av-ui](https://github.com/tpt-solutions/tpt-av-ui)<!--s--> 🚧 98%<!--/s--> · [av-asset](https://github.com/tpt-solutions/tpt-av-asset)<!--s--> 🚧 95%<!--/s--> | CRDT timelines · OSC/MIDI 2.0/DMX · media UI · proxies/thumbnails |
 | [tpt-cv](https://github.com/tpt-solutions/tpt-cv)<!--s--> 🚧 94%<!--/s--> | Computer vision (OpenCV alternative) |
 | [tpt-nova](https://github.com/tpt-solutions/tpt-nova)<!--s--> 🚧 98%<!--/s--> | AI-native ECS real-time engine |
-| [tpt-nova-games](https://github.com/tpt-solutions/tpt-nova-games)<!--s--> 🚧 89%<!--/s--> | Game-domain extension for TPT Nova: input, audio, animation, camera, character controllers and multiplayer |
-| [tpt-nova-sim](https://github.com/tpt-solutions/tpt-nova-sim)<!--s--> ⏳ 0%<!--/s--> | Simulation extension for Nova: deterministic rewindable time, synthetic sensors, bit-exact replay and RL bindings |
+| [tpt-nova-games](https://github.com/tpt-solutions/tpt-nova-games)<!--s--> 🚧 98%<!--/s--> | Game-domain extension for TPT Nova: input, audio, animation, camera, character controllers and multiplayer |
+| [tpt-nova-sim](https://github.com/tpt-solutions/tpt-nova-sim)<!--s--> 🚧 86%<!--/s--> | Simulation extension for Nova: deterministic rewindable time, synthetic sensors, bit-exact replay and RL bindings |
 | [tpt-nova-viz](https://github.com/tpt-solutions/tpt-nova-viz)<!--s--> 🚧 2%<!--/s--> | Precision visualisation extension for Nova: billion-point clouds, CAD/BIM, measurement and volumetric rendering |
 | [tpt-vfx](https://github.com/tpt-solutions/tpt-vfx)<!--s--> ⏳ 0%<!--/s--> | Pure-Rust, zero-C++ VFX/SFX orchestration: memory-mapped scene caches, volumetrics and ray tracing |
 | [tpt-gameforge](https://github.com/tpt-solutions/tpt-gameforge)<!--s--> 🚧 76%<!--/s--> | HTML5/WebGL game engine |
-| [tpt-pdf](https://github.com/tpt-solutions/tpt-pdf)<!--s--> 🚧 94%<!--/s--> · [tpt-glyph](https://github.com/tpt-solutions/tpt-glyph)<!--s--> 🚧 95%<!--/s--> · [tpt-wasmforge](https://github.com/tpt-solutions/tpt-wasmforge)<!--s--> 🚧 72%<!--/s--> | PDF processing · PDF/PS rendering · browser image/PDF |
+| [tpt-pdf](https://github.com/tpt-solutions/tpt-pdf)<!--s--> 🚧 97%<!--/s--> · [tpt-glyph](https://github.com/tpt-solutions/tpt-glyph)<!--s--> 🚧 95%<!--/s--> · [tpt-wasmforge](https://github.com/tpt-solutions/tpt-wasmforge)<!--s--> 🚧 72%<!--/s--> | PDF processing · PDF/PS rendering · browser image/PDF |
 | [tpt-doc](https://github.com/tpt-solutions/tpt-doc)<!--s--> 🚧 91%<!--/s--> | OOXML, FHIR, EDIFACT, PDF, signatures |
 | [tpt-codex](https://github.com/tpt-solutions/tpt-codex)<!--s--> 🚧 95%<!--/s--> | Headless, deterministic document and data workspace: one block model renders as a document, spreadsheet, slides or byte-exact PDF |
 | [tpt-css](https://github.com/tpt-solutions/tpt-css)<!--s--> ✅<!--/s--> | Clean-room, deterministic CSS engine with no third-party core dependencies |
@@ -745,7 +751,7 @@ Built on `tpt-math`, `tpt-compute` and `tpt-formal`. Most are "pure-Rust, AI-nat
 | **Umbrella** | [tpt-science](https://github.com/tpt-solutions/tpt-science)<!--s--> 🚧 99%<!--/s--> · [tpt-engineering](https://github.com/tpt-solutions/tpt-engineering)<!--s--> 🚧 94%<!--/s--> · [tpt-physics](https://github.com/tpt-solutions/tpt-physics)<!--s--> ✅<!--/s--> · [tpt-physics-engine](https://github.com/tpt-solutions/tpt-physics-engine)<!--s--> ❔<!--/s--> |
 | **Fluids, thermo, process** | [tpt-fluids](https://github.com/tpt-solutions/tpt-fluids)<!--s--> 🚧 95%<!--/s--> · [tpt-thermodynamics](https://github.com/tpt-solutions/tpt-thermodynamics)<!--s--> 🚧 85%<!--/s--> · [tpt-thermal](https://github.com/tpt-solutions/tpt-thermal)<!--s--> 🚧 78%<!--/s--> · [tpt-process](https://github.com/tpt-solutions/tpt-process)<!--s--> 🚧 97%<!--/s--> |
 | **Mechanics & structures** | [tpt-fem](https://github.com/tpt-solutions/tpt-fem)<!--s--> 🚧 97%<!--/s--> · [tpt-multibody-dynamics](https://github.com/tpt-solutions/tpt-multibody-dynamics)<!--s--> 🚧 94%<!--/s--> · [tpt-materials](https://github.com/tpt-solutions/tpt-materials)<!--s--> 🚧 98%<!--/s--> · [tpt-aero](https://github.com/tpt-solutions/tpt-aero)<!--s--> 🚧 89%<!--/s--> · [tpt-transportation](https://github.com/tpt-solutions/tpt-transportation)<!--s--> 🚧 98%<!--/s--> |
-| **Waves & fields** | [tpt-optics](https://github.com/tpt-solutions/tpt-optics)<!--s--> 🚧 95%<!--/s--> · [tpt-acoustics](https://github.com/tpt-solutions/tpt-acoustics)<!--s--> 🚧 97%<!--/s--> · [tpt-electromagnetics](https://github.com/tpt-solutions/tpt-electromagnetics)<!--s--> 🚧 87%<!--/s--> · [tpt-electronics](https://github.com/tpt-solutions/tpt-electronics)<!--s--> 🚧 99%<!--/s--> · [tpt-helios](https://github.com/tpt-solutions/tpt-helios)<!--s--> ⏳ 0%<!--/s--> |
+| **Waves & fields** | [tpt-optics](https://github.com/tpt-solutions/tpt-optics)<!--s--> 🚧 95%<!--/s--> · [tpt-acoustics](https://github.com/tpt-solutions/tpt-acoustics)<!--s--> 🚧 97%<!--/s--> · [tpt-electromagnetics](https://github.com/tpt-solutions/tpt-electromagnetics)<!--s--> 🚧 87%<!--/s--> · [tpt-electronics](https://github.com/tpt-solutions/tpt-electronics)<!--s--> 🚧 99%<!--/s--> · [tpt-helios](https://github.com/tpt-solutions/tpt-helios)<!--s--> 🚧 36%<!--/s--> |
 | **Chemistry & life sciences** | [tpt-chemistry](https://github.com/tpt-solutions/tpt-chemistry)<!--s--> 🚧 94%<!--/s--> · [tpt-soma](https://github.com/tpt-solutions/tpt-soma)<!--s--> 🚧 89%<!--/s--> · [tpt-cerebrum](https://github.com/tpt-solutions/tpt-cerebrum)<!--s--> 🚧 99%<!--/s--> · [tpt-medical](https://github.com/tpt-solutions/tpt-medical)<!--s--> 🚧 95%<!--/s--> · [tpt-biosig](https://github.com/tpt-solutions/tpt-biosig)<!--s--> 🚧 99%<!--/s--> · [tpt-spectra](https://github.com/tpt-solutions/tpt-spectra)<!--s--> ❔<!--/s--> · [tpt-biocad](https://github.com/tpt-solutions/tpt-biocad)<!--s--> 🚧 90%<!--/s--> · [tpt-bio](https://github.com/tpt-solutions/tpt-bio)<!--s--> 🚧 86%<!--/s--> · [tpt-dynamics](https://github.com/tpt-solutions/tpt-dynamics)<!--s--> 🚧 86%<!--/s--> · [tpt-molecule](https://github.com/tpt-solutions/tpt-molecule)<!--s--> ⏳ 0%<!--/s--> · [tpt-imaging](https://github.com/tpt-solutions/tpt-imaging)<!--s--> ⏳ 0%<!--/s--> · [tpt-somatic](https://github.com/tpt-solutions/tpt-somatic)<!--s--> ⏳ 0%<!--/s--> |
 | **Control, estimation, simulation** | [tpt-control](https://github.com/tpt-solutions/tpt-control)<!--s--> 🚧 96%<!--/s--> · [tpt-des](https://github.com/tpt-solutions/tpt-des)<!--s--> 🚧 95%<!--/s--> · [tpt-perception](https://github.com/tpt-solutions/tpt-perception)<!--s--> 🚧 89%<!--/s--> · [tpt-robotics](https://github.com/tpt-solutions/tpt-robotics)<!--s--> ✅<!--/s--> |
 | **Math & research** | [tpt-millenium](https://github.com/tpt-solutions/tpt-millenium)<!--s--> ❔<!--/s--> · [tpt-mathica](https://github.com/tpt-solutions/tpt-mathica)<!--s--> 🚧 55%<!--/s--> · [tpt-syntaxis](https://github.com/tpt-solutions/tpt-syntaxis)<!--s--> 🚧 93%<!--/s--> · [tpt-planetary](https://github.com/tpt-solutions/tpt-planetary)<!--s--> 🚧 69%<!--/s--> |
@@ -784,7 +790,7 @@ Shared core: [tpt-teleop](https://github.com/tpt-solutions/tpt-teleop)<!--s--> �
 [construction](https://github.com/tpt-solutions/tpt-teleop-construction)<!--s--> 🚧 95%<!--/s--> · [marine](https://github.com/tpt-solutions/tpt-teleop-marine)<!--s--> ❔<!--/s--> · [agri](https://github.com/tpt-solutions/tpt-teleop-agri)<!--s--> 🚧 95%<!--/s--> · [urban](https://github.com/tpt-solutions/tpt-teleop-urban)<!--s--> 🚧 42%<!--/s--> · [space](https://github.com/tpt-solutions/tpt-teleop-space)<!--s--> 🚧 94%<!--/s--> · [inspection](https://github.com/tpt-solutions/tpt-teleop-inspection)<!--s--> 🚧 88%<!--/s--> · [medical](https://github.com/tpt-solutions/tpt-teleop-medical)<!--s--> 🚧 58%<!--/s--> · [fleet](https://github.com/tpt-solutions/tpt-teleop-fleet)<!--s--> 🚧 97%<!--/s-->
 
 ### Energy, industry & infrastructure
-[tpt-energy](https://github.com/tpt-solutions/tpt-energy)<!--s--> 🚧 96%<!--/s--> · [tpt-power](https://github.com/tpt-solutions/tpt-power)<!--s--> 🚧 94%<!--/s--> · [tpt-dynamo](https://github.com/tpt-solutions/tpt-dynamo)<!--s--> 🚧 89%<!--/s--> · [tpt-relay](https://github.com/tpt-solutions/tpt-relay)<!--s--> 🚧 98%<!--/s--> · [tpt-servo](https://github.com/tpt-solutions/tpt-servo)<!--s--> 🚧 77%<!--/s--> · [tpt-water](https://github.com/tpt-solutions/tpt-water)<!--s--> ✅<!--/s--> · [tpt-datacenter](https://github.com/tpt-solutions/tpt-datacenter)<!--s--> 🚧 89%<!--/s--> · [tpt-tektos](https://github.com/tpt-solutions/tpt-tektos)<!--s--> 🚧 94%<!--/s--> · [tpt-convoy](https://github.com/tpt-solutions/tpt-convoy)<!--s--> ⏳ 0%<!--/s--> · [tpt-ignis](https://github.com/tpt-solutions/tpt-ignis)<!--s--> 🚧 62%<!--/s--> · [tpt-foundryos](https://github.com/tpt-solutions/tpt-foundryos)<!--s--> 🚧 94%<!--/s--> · [tpt-chrysalis](https://github.com/tpt-solutions/tpt-chrysalis)<!--s--> 🚧 94%<!--/s--> · [tpt-construction](https://github.com/tpt-solutions/tpt-construction)<!--s--> 🚧 90%<!--/s--> · [tpt-buildsmart](https://github.com/tpt-solutions/tpt-buildsmart)<!--s--> 🚧 86%<!--/s--> · [tpt-building-designer](https://github.com/tpt-solutions/tpt-building-designer)<!--s--> 🚧 64%<!--/s--> · [tpt-infrastructure-engineer](https://github.com/tpt-solutions/tpt-infrastructure-engineer)<!--s--> ❔<!--/s--> · [tpt-production](https://github.com/tpt-solutions/tpt-production)<!--s--> 🚧 91%<!--/s--> · [tpt-farmer](https://github.com/tpt-solutions/tpt-farmer)<!--s--> 🚧 82%<!--/s--> · [tpt-agriculture](https://github.com/tpt-solutions/tpt-agriculture)<!--s--> 🚧 89%<!--/s--> · [tpt-q-phase](https://github.com/tpt-solutions/tpt-q-phase)<!--s--> 🚧 74%<!--/s--> · [tpt-thermal-grid](https://github.com/tpt-solutions/tpt-thermal-grid)<!--s--> ⏳ 0%<!--/s--> · [tpt-vpp](https://github.com/tpt-solutions/tpt-vpp)<!--s--> ⏳ 0%<!--/s-->
+[tpt-energy](https://github.com/tpt-solutions/tpt-energy)<!--s--> 🚧 96%<!--/s--> · [tpt-power](https://github.com/tpt-solutions/tpt-power)<!--s--> 🚧 94%<!--/s--> · [tpt-dynamo](https://github.com/tpt-solutions/tpt-dynamo)<!--s--> 🚧 89%<!--/s--> · [tpt-relay](https://github.com/tpt-solutions/tpt-relay)<!--s--> 🚧 98%<!--/s--> · [tpt-servo](https://github.com/tpt-solutions/tpt-servo)<!--s--> 🚧 77%<!--/s--> · [tpt-water](https://github.com/tpt-solutions/tpt-water)<!--s--> ✅<!--/s--> · [tpt-datacenter](https://github.com/tpt-solutions/tpt-datacenter)<!--s--> 🚧 89%<!--/s--> · [tpt-tektos](https://github.com/tpt-solutions/tpt-tektos)<!--s--> 🚧 94%<!--/s--> · [tpt-convoy](https://github.com/tpt-solutions/tpt-convoy)<!--s--> ⏳ 0%<!--/s--> · [tpt-ignis](https://github.com/tpt-solutions/tpt-ignis)<!--s--> 🚧 62%<!--/s--> · [tpt-foundryos](https://github.com/tpt-solutions/tpt-foundryos)<!--s--> 🚧 94%<!--/s--> · [tpt-chrysalis](https://github.com/tpt-solutions/tpt-chrysalis)<!--s--> 🚧 94%<!--/s--> · [tpt-construction](https://github.com/tpt-solutions/tpt-construction)<!--s--> 🚧 96%<!--/s--> · [tpt-buildsmart](https://github.com/tpt-solutions/tpt-buildsmart)<!--s--> 🚧 86%<!--/s--> · [tpt-building-designer](https://github.com/tpt-solutions/tpt-building-designer)<!--s--> 🚧 64%<!--/s--> · [tpt-infrastructure-engineer](https://github.com/tpt-solutions/tpt-infrastructure-engineer)<!--s--> 🚧 82%<!--/s--> · [tpt-production](https://github.com/tpt-solutions/tpt-production)<!--s--> 🚧 91%<!--/s--> · [tpt-farmer](https://github.com/tpt-solutions/tpt-farmer)<!--s--> 🚧 82%<!--/s--> · [tpt-agriculture](https://github.com/tpt-solutions/tpt-agriculture)<!--s--> 🚧 89%<!--/s--> · [tpt-q-phase](https://github.com/tpt-solutions/tpt-q-phase)<!--s--> 🚧 74%<!--/s--> · [tpt-thermal-grid](https://github.com/tpt-solutions/tpt-thermal-grid)<!--s--> ⏳ 0%<!--/s--> · [tpt-vpp](https://github.com/tpt-solutions/tpt-vpp)
 
 ### Space, aviation, maritime, rail & vehicles
 [tpt-system-zero](https://github.com/tpt-solutions/tpt-system-zero)<!--s--> ✅<!--/s--> · [tpt-astrobus](https://github.com/tpt-solutions/tpt-astrobus)<!--s--> 🚧 79%<!--/s--> · [tpt-zenith](https://github.com/tpt-solutions/tpt-zenith)<!--s--> 🚧 85%<!--/s--> · [tpt-astrolink](https://github.com/tpt-solutions/tpt-astrolink)<!--s--> ✅<!--/s--> · [tpt-substrate](https://github.com/tpt-solutions/tpt-substrate)<!--s--> 🚧 95%<!--/s--> · [tpt-equinox](https://github.com/tpt-solutions/tpt-equinox)<!--s--> 🚧 90%<!--/s--> · [tpt-hiveforge](https://github.com/tpt-solutions/tpt-hiveforge)<!--s--> 🚧 93%<!--/s--> · [tpt-selenograph](https://github.com/tpt-solutions/tpt-selenograph)<!--s--> 🚧 98%<!--/s--> · [tpt-flight-control](https://github.com/tpt-solutions/tpt-flight-control)<!--s--> 🚧 89%<!--/s--> · [tpt-airport-control](https://github.com/tpt-solutions/tpt-airport-control)<!--s--> ❔<!--/s--> · [tpt-helm](https://github.com/tpt-solutions/tpt-helm)<!--s--> 🚧 76%<!--/s--> · [tpt-conductor](https://github.com/tpt-solutions/tpt-conductor)<!--s--> 🚧 3%<!--/s--> · [tpt-morph](https://github.com/tpt-solutions/tpt-morph)<!--s--> 🚧 59%<!--/s-->
@@ -830,13 +836,13 @@ Shared core: [tpt-teleop](https://github.com/tpt-solutions/tpt-teleop)<!--s--> �
 [tpt-aegis](https://github.com/tpt-solutions/tpt-aegis)<!--s--> 🚧 80%<!--/s--> (IAM) · [tpt-citadel](https://github.com/tpt-solutions/tpt-citadel)<!--s--> 🚧 96%<!--/s--> (secrets) · [tpt-identity](https://github.com/tpt-solutions/tpt-identity)<!--s--> 🚧 78%<!--/s--> (SSI/OIDC/VC) · [tpt-warden](https://github.com/tpt-solutions/tpt-warden)<!--s--> 🚧 62%<!--/s--> (LDAPv3) · [tpt-security-test](https://github.com/tpt-solutions/tpt-security-test)<!--s--> ✅<!--/s--> · [tpt-email](https://github.com/tpt-solutions/tpt-email)<!--s--> 🚧 90%<!--/s--> · [tpt-accessfix](https://github.com/tpt-solutions/tpt-accessfix)<!--s--> 🚧 97%<!--/s-->
 
 ### Business, finance & productivity
-[tpt-titan](https://github.com/tpt-solutions/tpt-titan)<!--s--> ✅<!--/s--> · [tpt-beacon](https://github.com/tpt-solutions/tpt-beacon)<!--s--> 🚧 92%<!--/s--> · [tpt-openledger](https://github.com/tpt-solutions/tpt-openledger)<!--s--> 🚧 96%<!--/s--> · [tpt-free-erp](https://github.com/tpt-solutions/tpt-free-erp)<!--s--> 🚧 99%<!--/s--> · [tpt-erp-rust](https://github.com/tpt-solutions/tpt-erp-rust)<!--s--> 🚧 77%<!--/s--> · [tpt-payments](https://github.com/tpt-solutions/tpt-payments)<!--s--> 🚧 95%<!--/s--> · [tpt-payment-merchant](https://github.com/tpt-solutions/tpt-payment-merchant)<!--s--> ❔<!--/s--> · [tpt-banking](https://github.com/tpt-solutions/tpt-banking)<!--s--> 🚧 94%<!--/s--> · [tpt-portus](https://github.com/tpt-solutions/tpt-portus)<!--s--> 🚧 56%<!--/s--> · [tpt-flow](https://github.com/tpt-solutions/tpt-flow)<!--s--> 🚧 84%<!--/s--> · [tpt-meridian](https://github.com/tpt-solutions/tpt-meridian)<!--s--> 🚧 94%<!--/s--> · [tpt-conduit](https://github.com/tpt-solutions/tpt-conduit)<!--s--> 🚧 84%<!--/s--> · [tpt-strategygraph](https://github.com/tpt-solutions/tpt-strategygraph)<!--s--> 🚧 90%<!--/s--> · [tpt-ms-ex](https://github.com/tpt-solutions/tpt-ms-ex)<!--s--> ❔<!--/s--> · [tpt-ms-ad](https://github.com/tpt-solutions/tpt-ms-ad)<!--s--> ❔<!--/s--> · [tpt-ms-cp](https://github.com/tpt-solutions/tpt-ms-cp)<!--s--> ❔<!--/s--> · [tpt-email-provider](https://github.com/tpt-solutions/tpt-email-provider)<!--s--> ✅<!--/s--> · [tpt-carbon](https://github.com/tpt-solutions/tpt-carbon)<!--s--> 🚧 0%<!--/s-->
+[tpt-titan](https://github.com/tpt-solutions/tpt-titan)<!--s--> ✅<!--/s--> · [tpt-beacon](https://github.com/tpt-solutions/tpt-beacon)<!--s--> 🚧 92%<!--/s--> · [tpt-openledger](https://github.com/tpt-solutions/tpt-openledger)<!--s--> 🚧 96%<!--/s--> · [tpt-free-erp](https://github.com/tpt-solutions/tpt-free-erp)<!--s--> 🚧 99%<!--/s--> · [tpt-erp-rust](https://github.com/tpt-solutions/tpt-erp-rust)<!--s--> ✅<!--/s--> · [tpt-payments](https://github.com/tpt-solutions/tpt-payments)<!--s--> 🚧 95%<!--/s--> · [tpt-payment-merchant](https://github.com/tpt-solutions/tpt-payment-merchant)<!--s--> ❔<!--/s--> · [tpt-banking](https://github.com/tpt-solutions/tpt-banking)<!--s--> 🚧 94%<!--/s--> · [tpt-portus](https://github.com/tpt-solutions/tpt-portus)<!--s--> 🚧 56%<!--/s--> · [tpt-flow](https://github.com/tpt-solutions/tpt-flow)<!--s--> 🚧 84%<!--/s--> · [tpt-meridian](https://github.com/tpt-solutions/tpt-meridian)<!--s--> 🚧 94%<!--/s--> · [tpt-conduit](https://github.com/tpt-solutions/tpt-conduit)<!--s--> 🚧 84%<!--/s--> · [tpt-strategygraph](https://github.com/tpt-solutions/tpt-strategygraph)<!--s--> 🚧 90%<!--/s--> · [tpt-ms-ex](https://github.com/tpt-solutions/tpt-ms-ex)<!--s--> ❔<!--/s--> · [tpt-ms-ad](https://github.com/tpt-solutions/tpt-ms-ad)<!--s--> ❔<!--/s--> · [tpt-ms-cp](https://github.com/tpt-solutions/tpt-ms-cp)<!--s--> ❔<!--/s--> · [tpt-email-provider](https://github.com/tpt-solutions/tpt-email-provider)<!--s--> ✅<!--/s--> · [tpt-carbon](https://github.com/tpt-solutions/tpt-carbon)<!--s--> 🚧 0%<!--/s-->
 
 ### Government & civic (incl. New Zealand)
 [tpt-government](https://github.com/tpt-solutions/tpt-government)<!--s--> ❔<!--/s--> · [tpt-gov-nz](https://github.com/tpt-solutions/tpt-gov-nz)<!--s--> 🚧 86%<!--/s--> · [tpt-gets-nz](https://github.com/tpt-solutions/tpt-gets-nz)<!--s--> ❔<!--/s--> · [tpt-datastack-nz](https://github.com/tpt-solutions/tpt-datastack-nz)<!--s--> 🚧 95%<!--/s--> · [tpt-healthcare-nz](https://github.com/tpt-solutions/tpt-healthcare-nz)<!--s--> 🚧 87%<!--/s--> · [tpt-credentials-nz](https://github.com/tpt-solutions/tpt-credentials-nz)<!--s--> ❔<!--/s--> · [tpt-poa-registry-nz](https://github.com/tpt-solutions/tpt-poa-registry-nz)<!--s--> ❔<!--/s--> · [tpt-will-estate-nz](https://github.com/tpt-solutions/tpt-will-estate-nz)<!--s--> ❔<!--/s--> · [tpt-resource-consent-nz](https://github.com/tpt-solutions/tpt-resource-consent-nz)<!--s--> ❔<!--/s--> · [tpt-marketplace-nz](https://github.com/tpt-solutions/tpt-marketplace-nz)<!--s--> ❔<!--/s--> · [tpt-law](https://github.com/tpt-solutions/tpt-law)<!--s--> 🚧 88%<!--/s--> · [tpt-court](https://github.com/tpt-solutions/tpt-court)<!--s--> 🚧 99%<!--/s--> · [tpt-police](https://github.com/tpt-solutions/tpt-police)<!--s--> ✅<!--/s--> · [tpt-emergency](https://github.com/tpt-solutions/tpt-emergency)<!--s--> ❔<!--/s--> · [tpt-local-emergency](https://github.com/tpt-solutions/tpt-local-emergency)<!--s--> ❔<!--/s--> · [tpt-smartcity](https://github.com/tpt-solutions/tpt-smartcity)<!--s--> ✅<!--/s--> · [tpt-transport](https://github.com/tpt-solutions/tpt-transport)<!--s--> ❔<!--/s--> · [tpt-power-utility](https://github.com/tpt-solutions/tpt-power-utility)<!--s--> 🚧 36%<!--/s--> · [tpt-water-utility](https://github.com/tpt-solutions/tpt-water-utility)<!--s--> ✅<!--/s--> · [tpt-school](https://github.com/tpt-solutions/tpt-school)<!--s--> 🚧 97%<!--/s--> · [tpt-library](https://github.com/tpt-solutions/tpt-library)<!--s--> ✅<!--/s--> · [tpt-doctor](https://github.com/tpt-solutions/tpt-doctor)<!--s--> ✅<!--/s--> · [tpt-cambium](https://github.com/tpt-solutions/tpt-cambium)<!--s--> 🚧 76%<!--/s-->
 
 ### Social, media & experimental
-[tpt-hearth](https://github.com/tpt-solutions/tpt-hearth)<!--s--> 🚧 38%<!--/s--> · [tpt-decentralized-social](https://github.com/tpt-solutions/tpt-decentralized-social)<!--s--> ❔<!--/s--> · [tpt-online-video](https://github.com/tpt-solutions/tpt-online-video)<!--s--> 🚧 78%<!--/s--> · [tpt-odyssey](https://github.com/tpt-solutions/tpt-odyssey)<!--s--> 🚧 87%<!--/s--> · [tpt-methuselah](https://github.com/tpt-solutions/tpt-methuselah)<!--s--> ⏳ 0%<!--/s--> · [tpt-pantheon](https://github.com/tpt-solutions/tpt-pantheon)<!--s--> 🚧 43%<!--/s--> · [tpt-family-hub](https://github.com/tpt-solutions/tpt-family-hub)<!--s--> ⏳ 0%<!--/s--> · [tpt-family-mesh](https://github.com/tpt-solutions/tpt-family-mesh)<!--s--> 🚧 6%<!--/s-->
+[tpt-hearth](https://github.com/tpt-solutions/tpt-hearth)<!--s--> 🚧 38%<!--/s--> · [tpt-decentralized-social](https://github.com/tpt-solutions/tpt-decentralized-social)<!--s--> ❔<!--/s--> · [tpt-online-video](https://github.com/tpt-solutions/tpt-online-video)<!--s--> 🚧 78%<!--/s--> · [tpt-odyssey](https://github.com/tpt-solutions/tpt-odyssey)<!--s--> 🚧 87%<!--/s--> · [tpt-methuselah](https://github.com/tpt-solutions/tpt-methuselah)<!--s--> ⏳ 0%<!--/s--> · [tpt-pantheon](https://github.com/tpt-solutions/tpt-pantheon)<!--s--> 🚧 43%<!--/s--> · [tpt-family-hub](https://github.com/tpt-solutions/tpt-family-hub)<!--s--> 🚧 83%<!--/s--> · [tpt-family-mesh](https://github.com/tpt-solutions/tpt-family-mesh)<!--s--> 🚧 32%<!--/s-->
 
 ---
 
