@@ -1,6 +1,6 @@
 {
   "org": "tpt-solutions",
-  "updated": "2026-12-06T11:32:20Z",
+  "updated": "2026-12-13T17:11:38Z",
   "repos": [
     {
       "name": "target-lexicon-mit",
@@ -42,7 +42,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-11-07T09:43:26Z",
+      "pushed_at": "2026-12-12T09:42:27Z",
       "done": 134,
       "left": 3
     },
@@ -270,7 +270,7 @@
         "zero-knowledge-proofs"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-03T02:43:43Z",
+      "pushed_at": "2026-12-09T02:43:48Z",
       "done": 254,
       "left": 8
     },
@@ -287,7 +287,7 @@
         "tree-sitter"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-06T01:04:37Z",
+      "pushed_at": "2026-12-13T01:03:52Z",
       "done": 270,
       "left": 5
     },
@@ -314,22 +314,33 @@
       "url": "https://github.com/tpt-solutions/tpt-app-bim-qto",
       "description": "Quantity takeoff application shell for TPT Solutions. Runs measurement rules from tpt-construction against neutral BIM models and exports quantities. Rust + SolidJS, multi-tenant via Postgres RLS. MIT OR Apache-2.0.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "bim",
+        "construction",
+        "estimating",
+        "quantity-takeoff",
+        "rust"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-04T02:27:56Z",
-      "done": 165,
-      "left": 74
+      "pushed_at": "2026-12-07T00:55:31Z",
+      "done": 188,
+      "left": 49
     },
     {
       "name": "tpt-app-erp-rust",
       "url": "https://github.com/tpt-solutions/tpt-app-erp-rust",
       "description": "Rust browser client for TPT ERP: sign in, view the chart of accounts and balances, and post journal entries against a running erp-server. Client only, no ledger.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "erp",
+        "general-ledger",
+        "rust",
+        "wasm"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-05T12:29:14Z",
-      "done": 82,
-      "left": 262
+      "pushed_at": "2026-12-10T11:56:38Z",
+      "done": 199,
+      "left": 148
     },
     {
       "name": "tpt-appfront",
@@ -349,7 +360,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-01T10:09:46Z",
+      "pushed_at": "2026-12-07T21:48:50Z",
       "done": 249,
       "left": 6
     },
@@ -360,7 +371,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-19T09:14:15Z",
+      "pushed_at": "2026-12-10T18:21:48Z",
       "done": 201,
       "left": 9
     },
@@ -463,7 +474,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-05T01:48:40Z",
+      "pushed_at": "2026-12-08T14:33:34Z",
       "done": 73,
       "left": 3
     },
@@ -517,7 +528,7 @@
         "threat-intelligence",
         "windows"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-06-16T13:45:22Z",
       "done": 81,
       "left": 19
@@ -660,7 +671,7 @@
       "description": "Open-source, self-hosted BI & analytics platform for TPT Keystone — a free Tableau/Looker alternative with a drag-and-drop query builder, real-time dashboards, and AI-powered natural language querying.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-07-27T01:46:02Z",
       "done": 104,
       "left": 8
@@ -677,7 +688,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-30T16:31:03Z",
+      "pushed_at": "2026-12-07T16:37:56Z",
       "done": 97,
       "left": 36
     },
@@ -699,7 +710,7 @@
         "zarr"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T10:06:32Z",
+      "pushed_at": "2026-12-07T09:56:23Z",
       "done": 185,
       "left": 29
     },
@@ -790,10 +801,10 @@
         "tailwindcss",
         "threejs"
       ],
-      "stars": 5,
-      "pushed_at": "2026-05-22T02:41:53Z",
-      "done": 32,
-      "left": 18
+      "stars": 6,
+      "pushed_at": "2026-12-13T03:17:33Z",
+      "done": 180,
+      "left": 12
     },
     {
       "name": "tpt-buildsmart",
@@ -944,7 +955,7 @@
       "description": "Proof-native, GPU-accelerated presentation, interaction, and media runtime for the TPT ecosystem — replaces the browser rendering pipeline with a wgpu render graph, zero-copy state, and eidos-verified layout.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-08-04T03:07:07Z",
       "done": 150,
       "left": 0
@@ -978,7 +989,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-02T15:26:30Z",
+      "pushed_at": "2026-12-09T15:25:03Z",
       "done": 139,
       "left": 37
     },
@@ -1044,7 +1055,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-10T05:56:53Z",
+      "pushed_at": "2026-12-13T16:12:03Z",
       "done": 105,
       "left": 7
     },
@@ -1268,9 +1279,9 @@
         "slh-dsa"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-24T04:35:44Z",
-      "done": 179,
-      "left": 21
+      "pushed_at": "2026-12-08T18:21:32Z",
+      "done": 181,
+      "left": 19
     },
     {
       "name": "tpt-crypto-rustls",
@@ -1537,7 +1548,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-04T19:10:32Z",
+      "pushed_at": "2026-12-08T10:54:09Z",
       "done": 148,
       "left": 2
     },
@@ -1569,7 +1580,7 @@
         "simulation"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T11:18:35Z",
+      "pushed_at": "2026-12-13T09:22:36Z",
       "done": 185,
       "left": 30
     },
@@ -1786,7 +1797,7 @@
         "thermodynamics"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-05T15:22:39Z",
+      "pushed_at": "2026-12-12T15:22:08Z",
       "done": 178,
       "left": 11
     },
@@ -1824,8 +1835,8 @@
         "event-sourcing",
         "rust"
       ],
-      "stars": 10,
-      "pushed_at": "2026-12-06T10:25:48Z",
+      "stars": 12,
+      "pushed_at": "2026-12-10T12:27:42Z",
       "done": 234,
       "left": 0
     },
@@ -1902,9 +1913,9 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-04T02:27:36Z",
-      "done": 56,
-      "left": 119
+      "pushed_at": "2026-12-07T01:04:08Z",
+      "done": 165,
+      "left": 10
     },
     {
       "name": "tpt-farmer",
@@ -2226,7 +2237,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-05T14:32:41Z",
+      "pushed_at": "2026-12-12T14:32:34Z",
       "done": 176,
       "left": 19
     },
@@ -2268,7 +2279,7 @@
       "description": "A secure, sandboxed, multi-threaded PDF and PostScript rendering engine in Rust. The Ghostscript successor: immutable graphics-state architecture enables safe concurrent multi-page rendering, powered by wgpu/raqote and a knowledge-graph-driven operator interpreter.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-08-05T21:15:44Z",
       "done": 116,
       "left": 5
@@ -2291,7 +2302,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T10:04:42Z",
+      "pushed_at": "2026-12-06T16:13:45Z",
       "done": 400,
       "left": 62
     },
@@ -2313,9 +2324,9 @@
         "workflow-automation"
       ],
       "stars": 0,
-      "pushed_at": "2025-12-03T07:45:32Z",
-      "done": null,
-      "left": null
+      "pushed_at": "2026-12-08T13:01:51Z",
+      "done": 73,
+      "left": 22
     },
     {
       "name": "tpt-gpu",
@@ -2335,7 +2346,7 @@
         "tptir"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-30T20:14:31Z",
+      "pushed_at": "2026-12-07T20:14:38Z",
       "done": 302,
       "left": 9
     },
@@ -2368,7 +2379,7 @@
         "privacy-act"
       ],
       "stars": 0,
-      "pushed_at": "2026-07-26T03:02:08Z",
+      "pushed_at": "2026-12-08T02:49:49Z",
       "done": 106,
       "left": 15
     },
@@ -2423,7 +2434,7 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-03T02:50:11Z",
+      "pushed_at": "2026-12-10T18:20:41Z",
       "done": 121,
       "left": 55
     },
@@ -2444,7 +2455,7 @@
       "description": "Universal WASM driver ecosystem. Write hardware drivers once in Rust, run them securely on any OS via capability-based sandboxing and formal verification",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-08-10T11:24:20Z",
       "done": 0,
       "left": 0
@@ -2530,12 +2541,12 @@
       "name": "tpt-imaging",
       "url": "https://github.com/tpt-solutions/tpt-imaging",
       "description": "Pure-Rust, zero-FFI medical image analysis and neuroimaging engine: an ITK and FreeSurfer alternative with DICOM/NIfTI I/O, registration, and topology-preserving cortical surface meshing. MIT OR Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-13T02:20:28Z",
-      "done": 0,
-      "left": 220
+      "pushed_at": "2026-12-08T21:19:11Z",
+      "done": 72,
+      "left": 149
     },
     {
       "name": "tpt-infer",
@@ -2586,11 +2597,19 @@
       "url": "https://github.com/tpt-solutions/tpt-invariant",
       "description": "Verify your Rust code's logic, not just its memory safety. Write contracts with #[requires], #[ensures] and invariant!, then check them with a fast, pure-Rust verifier. No Z3, no C++, no FFI.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "contracts",
+        "formal-verification",
+        "invariant",
+        "rust",
+        "smt",
+        "static-analysis",
+        "symbolic-execution"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-29T21:31:45Z",
-      "done": 82,
-      "left": 49
+      "pushed_at": "2026-12-09T02:40:35Z",
+      "done": 104,
+      "left": 32
     },
     {
       "name": "tpt-io-standards",
@@ -2673,7 +2692,7 @@
         "vp9"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-28T06:54:48Z",
+      "pushed_at": "2026-12-12T06:52:39Z",
       "done": 5,
       "left": 3
     },
@@ -2717,7 +2736,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-04T10:00:02Z",
+      "pushed_at": "2026-12-09T10:34:24Z",
       "done": 149,
       "left": 7
     },
@@ -2857,7 +2876,7 @@
         "seccomp"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T11:11:51Z",
+      "pushed_at": "2026-12-07T09:55:42Z",
       "done": 189,
       "left": 20
     },
@@ -3005,7 +3024,7 @@
         "symbolic-math"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-30T23:46:32Z",
+      "pushed_at": "2026-12-08T20:45:42Z",
       "done": 541,
       "left": 1
     },
@@ -3014,11 +3033,18 @@
       "url": "https://github.com/tpt-solutions/tpt-mathica",
       "description": "A Rust mathematical reasoning lab: a small trusted proof kernel plus automation, counterexample search, and conjecture generation to prove, disprove, repair, and audit mathematics.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "formal-verification",
+        "lean",
+        "lean4",
+        "mathematics",
+        "rust",
+        "theorem-proving"
+      ],
       "stars": 0,
-      "pushed_at": "2026-08-21T12:27:55Z",
-      "done": 21,
-      "left": 17
+      "pushed_at": "2026-12-13T12:05:07Z",
+      "done": 102,
+      "left": 0
     },
     {
       "name": "tpt-mathr",
@@ -3110,7 +3136,7 @@
         "self-hosted",
         "tauri"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-06-28T11:03:44Z",
       "done": 199,
       "left": 60
@@ -3169,6 +3195,24 @@
       "pushed_at": "2026-11-26T23:35:38Z",
       "done": 126,
       "left": 35
+    },
+    {
+      "name": "tpt-mnemosyne",
+      "url": "https://github.com/tpt-solutions/tpt-mnemosyne",
+      "description": "Verifiable agent memory: an append-only log of agent decisions, sealed by a Merkle tree. Signed checkpoints, tamper-evident audit export, and not a vector database.",
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "append-only-log",
+        "merkle-tree",
+        "rust",
+        "verifiable"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-08T03:09:05Z",
+      "done": 56,
+      "left": 19
     },
     {
       "name": "tpt-model",
@@ -3435,7 +3479,7 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-04T19:41:10Z",
+      "pushed_at": "2026-12-06T17:24:26Z",
       "done": 124,
       "left": 2
     },
@@ -3451,20 +3495,30 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-05T12:01:32Z",
-      "done": 50,
-      "left": 8
+      "pushed_at": "2026-12-06T17:24:16Z",
+      "done": 51,
+      "left": 7
     },
     {
       "name": "tpt-nova-viz",
       "url": "https://github.com/tpt-solutions/tpt-nova-viz",
       "description": "Precision visualization extension for tpt-nova: billion-point clouds, CAD/BIM, measurement, annotation, volumetric rendering and export. MIT OR Apache-2.0.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "data-visualization",
+        "dicom",
+        "gltf",
+        "lidar",
+        "point-cloud",
+        "rust",
+        "scientific-visualization",
+        "visualization",
+        "wgpu"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-18T18:02:18Z",
-      "done": 3,
-      "left": 124
+      "pushed_at": "2026-12-13T11:52:59Z",
+      "done": 234,
+      "left": 9
     },
     {
       "name": "tpt-novacore",
@@ -3561,7 +3615,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-05T15:52:20Z",
+      "pushed_at": "2026-12-12T15:52:24Z",
       "done": 111,
       "left": 12
     },
@@ -3637,9 +3691,26 @@
         "stripe-alternative"
       ],
       "stars": 5,
-      "pushed_at": "2026-12-03T12:57:03Z",
+      "pushed_at": "2026-12-10T02:18:56Z",
       "done": 58,
       "left": 3
+    },
+    {
+      "name": "tpt-payments-sim",
+      "url": "https://github.com/tpt-solutions/tpt-payments-sim",
+      "description": "Simulated card payment network (acquirer, scheme, issuer) with contract checks, idempotent operations and settlement reconciliation. Connects to no real network and moves no real money.",
+      "language": "Rust",
+      "topics": [
+        "card-payments",
+        "payments",
+        "payments-processing",
+        "rust",
+        "simulation"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-08T02:57:16Z",
+      "done": 29,
+      "left": 8
     },
     {
       "name": "tpt-pdf",
@@ -3655,7 +3726,7 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-03T23:26:43Z",
+      "pushed_at": "2026-12-10T19:34:59Z",
       "done": 174,
       "left": 4
     },
@@ -3696,7 +3767,7 @@
         "rust",
         "simulation"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2025-09-22T21:30:56Z",
       "done": null,
       "left": null
@@ -3761,7 +3832,7 @@
         "typescript"
       ],
       "stars": 0,
-      "pushed_at": "2026-06-14T04:19:34Z",
+      "pushed_at": "2026-12-08T02:50:38Z",
       "done": 251,
       "left": 0
     },
@@ -3854,7 +3925,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-18T07:34:51Z",
+      "pushed_at": "2026-12-09T07:34:09Z",
       "done": 99,
       "left": 10
     },
@@ -3999,7 +4070,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-29T13:05:28Z",
+      "pushed_at": "2026-12-13T13:03:49Z",
       "done": 153,
       "left": 13
     },
@@ -4065,7 +4136,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-01T10:09:16Z",
+      "pushed_at": "2026-12-08T01:34:52Z",
       "done": 115,
       "left": 0
     },
@@ -4097,7 +4168,7 @@
       "description": "Pure-Rust, no_std embedded declarative query engine for structured entity graphs: filtering, projection, graph traversal and aggregation with no database required.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-10-19T11:01:38Z",
       "done": 83,
       "left": 8
@@ -4131,7 +4202,7 @@
       "language": "Python",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-29T10:52:55Z",
+      "pushed_at": "2026-12-06T11:32:21Z",
       "done": null,
       "left": null
     },
@@ -4278,7 +4349,7 @@
         "ruc"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T04:43:54Z",
+      "pushed_at": "2026-12-08T04:34:46Z",
       "done": 154,
       "left": 47
     },
@@ -4351,7 +4422,7 @@
         "rustvac"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-06T02:42:38Z",
+      "pushed_at": "2026-12-11T08:01:35Z",
       "done": 199,
       "left": 15
     },
@@ -4416,7 +4487,7 @@
         "tomography"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-06T10:52:35Z",
+      "pushed_at": "2026-12-13T10:52:12Z",
       "done": 201,
       "left": 1
     },
@@ -4676,8 +4747,8 @@
         "solver"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T01:34:58Z",
-      "done": 109,
+      "pushed_at": "2026-12-09T02:46:27Z",
+      "done": 127,
       "left": 7
     },
     {
@@ -4827,7 +4898,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-11-29T04:12:49Z",
+      "pushed_at": "2026-12-13T04:12:05Z",
       "done": 224,
       "left": 2
     },
@@ -4837,7 +4908,7 @@
       "description": "Delay-tolerant mesh networking & edge-compute orchestration for lunar robot fleets — WebAssembly-sandboxed AI offload, gossip service discovery, and PQC-secured DTN routing, independent of Earth.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-07-21T13:27:23Z",
       "done": 43,
       "left": 2
@@ -4860,7 +4931,7 @@
         "ros2"
       ],
       "stars": 2,
-      "pushed_at": "2026-07-03T11:46:06Z",
+      "pushed_at": "2026-12-08T02:47:45Z",
       "done": 121,
       "left": 8
     },
@@ -5208,7 +5279,7 @@
         "svelte",
         "tauri"
       ],
-      "stars": 1,
+      "stars": 2,
       "pushed_at": "2026-07-24T11:03:12Z",
       "done": 68,
       "left": 0
@@ -5253,7 +5324,7 @@
         "transit"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-05T13:28:05Z",
+      "pushed_at": "2026-12-12T11:43:00Z",
       "done": null,
       "left": null
     },
@@ -5304,7 +5375,7 @@
         "usb"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-29T12:23:37Z",
+      "pushed_at": "2026-12-06T12:22:55Z",
       "done": 107,
       "left": 23
     },
@@ -5356,7 +5427,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-14T14:53:07Z",
+      "pushed_at": "2026-12-12T14:52:14Z",
       "done": 85,
       "left": 1
     },
@@ -5373,7 +5444,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-03T12:58:26Z",
+      "pushed_at": "2026-12-10T00:44:09Z",
       "done": 225,
       "left": 6
     },
@@ -5406,7 +5477,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-12-03T23:27:52Z",
+      "pushed_at": "2026-12-10T16:23:56Z",
       "done": 158,
       "left": 3
     },
@@ -5417,7 +5488,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-04T10:23:54Z",
+      "pushed_at": "2026-12-11T10:23:34Z",
       "done": 193,
       "left": 6
     },
@@ -5749,7 +5820,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-10-24T12:50:56Z",
+      "pushed_at": "2026-12-13T08:30:00Z",
       "done": 279,
       "left": 40
     },
@@ -5798,7 +5869,7 @@
         "windowing"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-04T00:36:01Z",
+      "pushed_at": "2026-12-13T11:58:57Z",
       "done": 97,
       "left": 11
     },
