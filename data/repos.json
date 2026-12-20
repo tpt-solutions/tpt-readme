@@ -1,6 +1,6 @@
 {
   "org": "tpt-solutions",
-  "updated": "2026-12-13T17:11:38Z",
+  "updated": "2026-12-20T09:06:26Z",
   "repos": [
     {
       "name": "target-lexicon-mit",
@@ -216,7 +216,7 @@
         "typescript",
         "websocket"
       ],
-      "stars": 2,
+      "stars": 3,
       "pushed_at": "2026-07-24T10:41:59Z",
       "done": null,
       "left": null
@@ -248,7 +248,7 @@
         "vehicle-routing"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-01T11:09:45Z",
+      "pushed_at": "2026-12-14T11:35:24Z",
       "done": 157,
       "left": 28
     },
@@ -270,7 +270,7 @@
         "zero-knowledge-proofs"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-09T02:43:48Z",
+      "pushed_at": "2026-12-15T20:13:56Z",
       "done": 254,
       "left": 8
     },
@@ -287,7 +287,7 @@
         "tree-sitter"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-13T01:03:52Z",
+      "pushed_at": "2026-12-20T01:04:00Z",
       "done": 270,
       "left": 5
     },
@@ -338,9 +338,9 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-10T11:56:38Z",
-      "done": 199,
-      "left": 148
+      "pushed_at": "2026-12-19T05:46:48Z",
+      "done": 309,
+      "left": 46
     },
     {
       "name": "tpt-appfront",
@@ -360,7 +360,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-07T21:48:50Z",
+      "pushed_at": "2026-12-14T21:46:34Z",
       "done": 249,
       "left": 6
     },
@@ -371,7 +371,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-10T18:21:48Z",
+      "pushed_at": "2026-12-17T09:12:33Z",
       "done": 201,
       "left": 9
     },
@@ -507,7 +507,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-01T11:11:50Z",
+      "pushed_at": "2026-12-15T10:43:17Z",
       "done": 90,
       "left": 4
     },
@@ -595,7 +595,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-26T21:36:01Z",
+      "pushed_at": "2026-12-17T21:34:06Z",
       "done": 163,
       "left": 2
     },
@@ -688,7 +688,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-07T16:37:56Z",
+      "pushed_at": "2026-12-14T21:56:57Z",
       "done": 97,
       "left": 36
     },
@@ -710,7 +710,7 @@
         "zarr"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-07T09:56:23Z",
+      "pushed_at": "2026-12-14T09:55:32Z",
       "done": 185,
       "left": 29
     },
@@ -779,6 +779,17 @@
       "pushed_at": "2026-09-04T10:56:51Z",
       "done": 274,
       "left": 0
+    },
+    {
+      "name": "tpt-browser",
+      "url": "https://github.com/tpt-solutions/tpt-browser",
+      "description": "A clean-room, pure-Rust web browser and document runtime built from the tpt ecosystem.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-14T15:17:38Z",
+      "done": 24,
+      "left": 176
     },
     {
       "name": "tpt-building-designer",
@@ -989,7 +1000,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-09T15:25:03Z",
+      "pushed_at": "2026-12-16T15:25:00Z",
       "done": 139,
       "left": 37
     },
@@ -1058,6 +1069,24 @@
       "pushed_at": "2026-12-13T16:12:03Z",
       "done": 105,
       "left": 7
+    },
+    {
+      "name": "tpt-comms",
+      "url": "https://github.com/tpt-solutions/tpt-comms",
+      "description": "Mesh-native team chat server in Rust. Single binary with embedded SQLite and a wasm web client. Binds only to the tpt-mesh interface, with magic-link sign-in via tpt-identity.",
+      "language": "Rust",
+      "topics": [
+        "cgnat",
+        "chat",
+        "rust",
+        "tailscale",
+        "team-chat",
+        "wasm"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-16T20:50:24Z",
+      "done": 15,
+      "left": 0
     },
     {
       "name": "tpt-compute",
@@ -1279,9 +1308,9 @@
         "slh-dsa"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-08T18:21:32Z",
-      "done": 181,
-      "left": 19
+      "pushed_at": "2026-12-20T08:01:25Z",
+      "done": 189,
+      "left": 18
     },
     {
       "name": "tpt-crypto-rustls",
@@ -1290,9 +1319,9 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-18T02:36:47Z",
-      "done": 4,
-      "left": 8
+      "pushed_at": "2026-12-19T20:31:12Z",
+      "done": 16,
+      "left": 22
     },
     {
       "name": "tpt-css",
@@ -1339,7 +1368,7 @@
         "zero-copy"
       ],
       "stars": 1,
-      "pushed_at": "2026-08-25T13:07:49Z",
+      "pushed_at": "2026-12-15T11:26:10Z",
       "done": 143,
       "left": 8
     },
@@ -1350,7 +1379,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-02T06:34:17Z",
+      "pushed_at": "2026-12-16T06:33:30Z",
       "done": 238,
       "left": 6
     },
@@ -1548,7 +1577,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-08T10:54:09Z",
+      "pushed_at": "2026-12-15T07:04:57Z",
       "done": 148,
       "left": 2
     },
@@ -1580,7 +1609,7 @@
         "simulation"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-13T09:22:36Z",
+      "pushed_at": "2026-12-13T23:15:06Z",
       "done": 185,
       "left": 30
     },
@@ -1775,7 +1804,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-09-26T08:58:41Z",
+      "pushed_at": "2026-12-15T04:30:57Z",
       "done": 232,
       "left": 8
     },
@@ -1800,6 +1829,17 @@
       "pushed_at": "2026-12-12T15:22:08Z",
       "done": 178,
       "left": 11
+    },
+    {
+      "name": "tpt-enuma",
+      "url": "https://github.com/tpt-solutions/tpt-enuma",
+      "description": "Pure Rust, zero-dependency formal verification engine: an in-process DPLL(T) SMT solver for contract, bounds, and overflow checking.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-17T02:53:11Z",
+      "done": 0,
+      "left": 68
     },
     {
       "name": "tpt-episteme",
@@ -1836,7 +1876,7 @@
         "rust"
       ],
       "stars": 12,
-      "pushed_at": "2026-12-10T12:27:42Z",
+      "pushed_at": "2026-12-19T05:47:15Z",
       "done": 234,
       "left": 0
     },
@@ -2237,7 +2277,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-12T14:32:34Z",
+      "pushed_at": "2026-12-19T14:32:35Z",
       "done": 176,
       "left": 19
     },
@@ -2346,9 +2386,9 @@
         "tptir"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-07T20:14:38Z",
-      "done": 302,
-      "left": 9
+      "pushed_at": "2026-12-19T18:38:47Z",
+      "done": 333,
+      "left": 27
     },
     {
       "name": "tpt-hands",
@@ -2434,7 +2474,7 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-10T18:20:41Z",
+      "pushed_at": "2026-12-16T18:55:30Z",
       "done": 121,
       "left": 55
     },
@@ -2542,11 +2582,21 @@
       "url": "https://github.com/tpt-solutions/tpt-imaging",
       "description": "Pure-Rust, zero-FFI medical image analysis and neuroimaging engine: an ITK and FreeSurfer alternative with DICOM/NIfTI I/O, registration, and topology-preserving cortical surface meshing. MIT OR Apache-2.0.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "dicom",
+        "image-processing",
+        "image-segmentation",
+        "isosurface",
+        "medical-imaging",
+        "mesh",
+        "neuroimaging",
+        "nifti",
+        "rust"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-08T21:19:11Z",
-      "done": 72,
-      "left": 149
+      "pushed_at": "2026-12-15T02:47:00Z",
+      "done": 161,
+      "left": 76
     },
     {
       "name": "tpt-infer",
@@ -2586,11 +2636,18 @@
       "url": "https://github.com/tpt-solutions/tpt-intellect",
       "description": "Rust-native structured intelligence primitive: typed, deterministic decisions (classify, rank, score, predict, compare) without natural-language generation or vendor lock-in.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "deterministic",
+        "inference",
+        "probabilistic-programming",
+        "rust",
+        "structured-output",
+        "typed-decisions"
+      ],
       "stars": 0,
-      "pushed_at": "2026-09-28T10:30:49Z",
-      "done": 212,
-      "left": 14
+      "pushed_at": "2026-12-14T14:41:45Z",
+      "done": 236,
+      "left": 11
     },
     {
       "name": "tpt-invariant",
@@ -2607,9 +2664,9 @@
         "symbolic-execution"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-09T02:40:35Z",
-      "done": 104,
-      "left": 32
+      "pushed_at": "2026-12-16T02:08:37Z",
+      "done": 122,
+      "left": 15
     },
     {
       "name": "tpt-io-standards",
@@ -2692,7 +2749,7 @@
         "vp9"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-12T06:52:39Z",
+      "pushed_at": "2026-12-19T06:52:48Z",
       "done": 5,
       "left": 3
     },
@@ -2719,6 +2776,26 @@
       "left": 4
     },
     {
+      "name": "tpt-kyber",
+      "url": "https://github.com/tpt-solutions/tpt-kyber",
+      "description": "tpt-kyber: an AI-native, intent-based mobile OS built on a zero-dependency Rust microkernel and capability-based security.",
+      "language": "Rust",
+      "topics": [
+        "aarch64",
+        "capability-security",
+        "kernel",
+        "microkernel",
+        "mobile-os",
+        "operating-system",
+        "qemu",
+        "rust"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-16T02:08:11Z",
+      "done": 111,
+      "left": 55
+    },
+    {
       "name": "tpt-l-riscv",
       "url": "https://github.com/tpt-solutions/tpt-l-riscv",
       "description": "Modular, memory-safe, no_std-first Rust ecosystem for RISC-V: arch, HAL, async, SBI/boot, NPU and embedded Linux tooling. MIT OR Apache-2.0.",
@@ -2736,7 +2813,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-09T10:34:24Z",
+      "pushed_at": "2026-12-16T10:33:44Z",
       "done": 149,
       "left": 7
     },
@@ -2789,9 +2866,9 @@
         "wasm"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-27T00:26:17Z",
-      "done": 281,
-      "left": 35
+      "pushed_at": "2026-12-17T02:12:30Z",
+      "done": 328,
+      "left": 27
     },
     {
       "name": "tpt-lexicon",
@@ -2892,6 +2969,17 @@
       "left": 8
     },
     {
+      "name": "tpt-llm",
+      "url": "https://github.com/tpt-solutions/tpt-llm",
+      "description": "Pure-Rust, zero-copy, verification-first LLM training orchestrator: data, tokenizers, optimizers, scale.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-20T08:00:50Z",
+      "done": 76,
+      "left": 16
+    },
+    {
       "name": "tpt-local-ai",
       "url": "https://github.com/tpt-solutions/tpt-local-ai",
       "description": "A high-performance, zero-cost Rust toolkit for local AI. Features HuggingFace model caching, LoRA weight merging, safetensors I/O, and pure-Rust tokenization.",
@@ -2948,12 +3036,12 @@
       "name": "tpt-logic",
       "url": "https://github.com/tpt-solutions/tpt-logic",
       "description": "Zero-dependency neuro-symbolic verification engine. Translates ML outputs into QF_LRA constraints and proves them against safety contracts with exact Fourier-Motzkin elimination before any action runs. MIT OR Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-27T00:49:17Z",
-      "done": 0,
-      "left": 75
+      "pushed_at": "2026-12-14T23:16:23Z",
+      "done": 85,
+      "left": 10
     },
     {
       "name": "tpt-logos",
@@ -3024,7 +3112,7 @@
         "symbolic-math"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-08T20:45:42Z",
+      "pushed_at": "2026-12-14T23:45:16Z",
       "done": 541,
       "left": 1
     },
@@ -3042,9 +3130,42 @@
         "theorem-proving"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-13T12:05:07Z",
+      "pushed_at": "2026-12-14T13:29:47Z",
       "done": 102,
       "left": 0
+    },
+    {
+      "name": "tpt-mathl",
+      "url": "https://github.com/tpt-solutions/tpt-mathl",
+      "description": "Rust-native executable mathematics: theorems as Rust programs with compile-time contracts, discharged by an integrated QF_LRA solver.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-17T02:02:31Z",
+      "done": 0,
+      "left": 144
+    },
+    {
+      "name": "tpt-mathl-kernel",
+      "url": "https://github.com/tpt-solutions/tpt-mathl-kernel",
+      "description": "AI-native verification kernel in pure Rust: a stateless, embeddable, batchable proof checker for agent workloads. Dependent type theory, structured errors,",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-17T02:13:52Z",
+      "done": 0,
+      "left": 62
+    },
+    {
+      "name": "tpt-mathlib",
+      "url": "https://github.com/tpt-solutions/tpt-mathlib",
+      "description": "Pure-Rust toolkit that compiles formal mathematics (Lean/Mathlib) into verified Rust code, tooling and FFI bridges. Dual MIT/Apache-2.0.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-17T01:47:16Z",
+      "done": 0,
+      "left": 87
     },
     {
       "name": "tpt-mathr",
@@ -3061,12 +3182,19 @@
       "name": "tpt-matrix",
       "url": "https://github.com/tpt-solutions/tpt-matrix",
       "description": "Compute-first, zero-build-script GPU substrate in Rust for the TPT stack. Vulkan, Metal and DX12 behind one API. Pure Rust FFI, no wgpu, no naga, dual MIT OR Apache-2.0.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "compute-shader",
+        "glsl",
+        "gpu",
+        "gpu-compute",
+        "rust",
+        "vulkan"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-25T21:35:24Z",
-      "done": 13,
-      "left": 96
+      "pushed_at": "2026-12-17T07:39:10Z",
+      "done": 108,
+      "left": 40
     },
     {
       "name": "tpt-mcpbox",
@@ -3078,6 +3206,17 @@
       "pushed_at": "2026-11-18T03:22:14Z",
       "done": 81,
       "left": 27
+    },
+    {
+      "name": "tpt-medecho",
+      "url": "https://github.com/tpt-solutions/tpt-medecho",
+      "description": "Non-invasive multi-analyte blood diagnostics using photoacoustic spectroscopy and NIR referencing. Rust firmware, Rust companion app, and open hardware, under MIT OR Apache-2.0.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-17T00:15:36Z",
+      "done": 0,
+      "left": 86
     },
     {
       "name": "tpt-media",
@@ -3159,7 +3298,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T16:26:18Z",
+      "pushed_at": "2026-12-16T16:24:24Z",
       "done": 154,
       "left": 6
     },
@@ -3192,7 +3331,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-26T23:35:38Z",
+      "pushed_at": "2026-12-17T23:34:40Z",
       "done": 126,
       "left": 35
     },
@@ -3285,7 +3424,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-05T03:33:02Z",
+      "pushed_at": "2026-12-19T03:32:41Z",
       "done": 76,
       "left": 40
     },
@@ -3373,9 +3512,9 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-09-24T07:22:39Z",
-      "done": 48,
-      "left": 8
+      "pushed_at": "2026-12-15T04:31:14Z",
+      "done": 50,
+      "left": 7
     },
     {
       "name": "tpt-netmon",
@@ -3516,9 +3655,9 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-13T11:52:59Z",
-      "done": 234,
-      "left": 9
+      "pushed_at": "2026-12-16T17:45:06Z",
+      "done": 240,
+      "left": 3
     },
     {
       "name": "tpt-novacore",
@@ -3615,7 +3754,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-12T15:52:24Z",
+      "pushed_at": "2026-12-19T15:52:15Z",
       "done": 111,
       "left": 12
     },
@@ -3691,7 +3830,7 @@
         "stripe-alternative"
       ],
       "stars": 5,
-      "pushed_at": "2026-12-10T02:18:56Z",
+      "pushed_at": "2026-12-17T02:59:32Z",
       "done": 58,
       "left": 3
     },
@@ -3726,7 +3865,7 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-10T19:34:59Z",
+      "pushed_at": "2026-12-17T19:34:55Z",
       "done": 174,
       "left": 4
     },
@@ -3925,7 +4064,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-09T07:34:09Z",
+      "pushed_at": "2026-12-16T22:29:51Z",
       "done": 99,
       "left": 10
     },
@@ -3933,12 +4072,12 @@
       "name": "tpt-prism",
       "url": "https://github.com/tpt-solutions/tpt-prism",
       "description": "Pure-MIT-or-Apache-2.0, zero-build-script GPU rasterization substrate for the TPT engine. Replaces wgpu's runtime validation with type-state encoding and formal contracts. Vulkan, Metal, DX12.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T21:30:18Z",
-      "done": 0,
-      "left": 92
+      "pushed_at": "2026-12-15T17:53:48Z",
+      "done": 80,
+      "left": 12
     },
     {
       "name": "tpt-privd",
@@ -3999,7 +4138,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-25T12:55:18Z",
+      "pushed_at": "2026-12-16T12:54:00Z",
       "done": 260,
       "left": 65
     },
@@ -4019,9 +4158,9 @@
         "z3"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-29T21:31:33Z",
-      "done": 90,
-      "left": 45
+      "pushed_at": "2026-12-14T23:17:01Z",
+      "done": 95,
+      "left": 40
     },
     {
       "name": "tpt-proto",
@@ -4136,9 +4275,29 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-08T01:34:52Z",
+      "pushed_at": "2026-12-15T01:33:52Z",
       "done": 115,
       "left": 0
+    },
+    {
+      "name": "tpt-pyxis",
+      "url": "https://github.com/tpt-solutions/tpt-pyxis",
+      "description": "Device-agnostic, formally verifiable spatial telemetry framework in pure Rust. Fuses GNSS and IMU data from ESP32 trackers and mobile devices, validates it against QF_LRA physical limits, and publishes Ed25519-signed telemetry. MIT OR Apache-2.0",
+      "language": "Rust",
+      "topics": [
+        "ed25519",
+        "geodesy",
+        "gnss",
+        "imu",
+        "rust",
+        "spoofing-detector",
+        "telemetry",
+        "websocket"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-16T01:06:23Z",
+      "done": 50,
+      "left": 42
     },
     {
       "name": "tpt-q-phase",
@@ -4202,7 +4361,7 @@
       "language": "Python",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-06T11:32:21Z",
+      "pushed_at": "2026-12-13T17:11:39Z",
       "done": null,
       "left": null
     },
@@ -4349,7 +4508,7 @@
         "ruc"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-08T04:34:46Z",
+      "pushed_at": "2026-12-15T04:34:26Z",
       "done": 154,
       "left": 47
     },
@@ -4703,9 +4862,20 @@
         "sse2"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-23T13:11:45Z",
+      "pushed_at": "2026-12-14T13:09:14Z",
       "done": 347,
       "left": 86
+    },
+    {
+      "name": "tpt-singularity",
+      "url": "https://github.com/tpt-solutions/tpt-singularity",
+      "description": "Master spec and integration map for the TPT stack: a formally verified, capability-based path from stochastic AI to deterministic, auditable systems. Starts with a simulated payments wedge. Includes licence policy and supply-chain rules.",
+      "language": "Shell",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-16T22:39:57Z",
+      "done": 24,
+      "left": 51
     },
     {
       "name": "tpt-smartcity",
@@ -4747,7 +4917,7 @@
         "solver"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-09T02:46:27Z",
+      "pushed_at": "2026-12-16T02:09:26Z",
       "done": 127,
       "left": 7
     },
@@ -4898,7 +5068,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-12-13T04:12:05Z",
+      "pushed_at": "2026-12-20T04:12:05Z",
       "done": 224,
       "left": 2
     },
@@ -4973,11 +5143,20 @@
       "url": "https://github.com/tpt-solutions/tpt-syntaxis",
       "description": "Maths. Rust + Lean 4 engine that discovers, verifies, minimizes, and publishes novel theorems — symbolic search by default, AI-assisted when you want it.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "automated-theorem-proving",
+        "formal-verification",
+        "lean4",
+        "mathematics",
+        "mathlib",
+        "proof-search",
+        "rust",
+        "theorem-proving"
+      ],
       "stars": 0,
-      "pushed_at": "2026-08-15T07:22:29Z",
-      "done": 28,
-      "left": 2
+      "pushed_at": "2026-12-17T10:07:50Z",
+      "done": 31,
+      "left": 4
     },
     {
       "name": "tpt-system-zero",
@@ -5016,12 +5195,20 @@
       "name": "tpt-tachyon",
       "url": "https://github.com/tpt-solutions/tpt-tachyon",
       "description": "Deterministic, short-range, high-bandwidth wireless interconnect that makes wireless devices behave like local hardware endpoints. Targets wireless PCIe-like accelerator fabrics. Spec-first, simulation-first, Rust. Research stage.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "deterministic",
+        "interconnect",
+        "no-std",
+        "rust",
+        "simulation",
+        "udp",
+        "wireless"
+      ],
       "stars": 0,
-      "pushed_at": "2026-11-02T23:00:46Z",
-      "done": 0,
-      "left": 209
+      "pushed_at": "2026-12-17T00:45:16Z",
+      "done": 140,
+      "left": 73
     },
     {
       "name": "tpt-tektos",
@@ -5214,7 +5401,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-08T21:13:04Z",
+      "pushed_at": "2026-12-13T21:12:22Z",
       "done": 92,
       "left": 2
     },
@@ -5279,7 +5466,7 @@
         "svelte",
         "tauri"
       ],
-      "stars": 2,
+      "stars": 0,
       "pushed_at": "2026-07-24T11:03:12Z",
       "done": 68,
       "left": 0
@@ -5324,7 +5511,7 @@
         "transit"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-12T11:43:00Z",
+      "pushed_at": "2026-12-19T11:43:08Z",
       "done": null,
       "left": null
     },
@@ -5444,7 +5631,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-10T00:44:09Z",
+      "pushed_at": "2026-12-17T03:20:47Z",
       "done": 225,
       "left": 6
     },
@@ -5477,7 +5664,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-12-10T16:23:56Z",
+      "pushed_at": "2026-12-17T16:23:47Z",
       "done": 158,
       "left": 3
     },
@@ -5488,7 +5675,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-11T10:23:34Z",
+      "pushed_at": "2026-12-18T10:23:53Z",
       "done": 193,
       "left": 6
     },
@@ -5518,12 +5705,12 @@
       "name": "tpt-vpp-nz",
       "url": "https://github.com/tpt-solutions/tpt-vpp-nz",
       "description": "Open-source agentic energy arbitrage: deterministic, auditable battery and EV charging against real-time NZ wholesale prices. Rust. MIT/Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-06T01:59:22Z",
-      "done": 0,
-      "left": 157
+      "pushed_at": "2026-12-16T22:03:07Z",
+      "done": 54,
+      "left": 68
     },
     {
       "name": "tpt-w-clipboard",
@@ -5766,8 +5953,8 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-11-26T07:01:59Z",
-      "done": 167,
+      "pushed_at": "2026-12-19T09:05:37Z",
+      "done": 200,
       "left": 16
     },
     {
@@ -5820,9 +6007,9 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-13T08:30:00Z",
-      "done": 279,
-      "left": 40
+      "pushed_at": "2026-12-16T03:00:35Z",
+      "done": 317,
+      "left": 55
     },
     {
       "name": "tpt-webrtc",
