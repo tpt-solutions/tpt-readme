@@ -1,6 +1,6 @@
 {
   "org": "tpt-solutions",
-  "updated": "2026-12-20T09:06:26Z",
+  "updated": "2026-12-27T09:58:50Z",
   "repos": [
     {
       "name": "target-lexicon-mit",
@@ -270,7 +270,7 @@
         "zero-knowledge-proofs"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-15T20:13:56Z",
+      "pushed_at": "2026-12-22T20:13:48Z",
       "done": 254,
       "left": 8
     },
@@ -287,7 +287,7 @@
         "tree-sitter"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-20T01:04:00Z",
+      "pushed_at": "2026-12-27T01:03:45Z",
       "done": 270,
       "left": 5
     },
@@ -359,8 +359,8 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 1,
-      "pushed_at": "2026-12-14T21:46:34Z",
+      "stars": 2,
+      "pushed_at": "2026-12-23T05:36:30Z",
       "done": 249,
       "left": 6
     },
@@ -472,11 +472,19 @@
       "url": "https://github.com/tpt-solutions/tpt-audio",
       "description": "Cross-platform audio router & virtual mixer (Windows WASAPI, Linux PipeWire): route any source to any sink with a live matrix, per-route/per-app volume, shareable presets, plugins, localization, and a headless JSON CLI.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "audio",
+        "audio-engine",
+        "audio-processing",
+        "clap",
+        "dsp",
+        "pipewire",
+        "real-time-audio"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-08T14:33:34Z",
-      "done": 73,
-      "left": 3
+      "pushed_at": "2026-12-25T08:55:36Z",
+      "done": 105,
+      "left": 16
     },
     {
       "name": "tpt-augur",
@@ -496,9 +504,9 @@
         "variational-inference"
       ],
       "stars": 0,
-      "pushed_at": "2026-10-26T21:11:26Z",
-      "done": 59,
-      "left": 75
+      "pushed_at": "2026-12-25T01:04:18Z",
+      "done": 121,
+      "left": 36
     },
     {
       "name": "tpt-aura",
@@ -571,9 +579,17 @@
       "url": "https://github.com/tpt-solutions/tpt-av-test",
       "description": "Pure-Rust conformance, fuzzing, and benchmarking harness for the TPT AV Stack — golden-master testing, real-time safety checks, and mock hardware, MIT/Apache-2.0 licensed.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "benchmarking",
+        "conformance-testing",
+        "fuzzing",
+        "property-based-testing",
+        "rust",
+        "test-harness",
+        "testing"
+      ],
       "stars": 0,
-      "pushed_at": "2026-10-27T21:29:55Z",
+      "pushed_at": "2026-12-25T00:38:48Z",
       "done": 63,
       "left": 0
     },
@@ -593,9 +609,19 @@
       "url": "https://github.com/tpt-solutions/tpt-axiom",
       "description": "Probabilistic types and native Zero-Knowledge circuit generation for Rust — Fuzzy<T>/Distribution<T> with automatic variance propagation and a #[zk_provable] macro, formally verified via tpt-telos.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "error-propagation",
+        "fuzzy-logic",
+        "probability",
+        "proc-macro",
+        "rust",
+        "uncertainty",
+        "wasm",
+        "zero-knowledge",
+        "zkp"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-17T21:34:06Z",
+      "pushed_at": "2026-12-26T12:06:32Z",
       "done": 163,
       "left": 2
     },
@@ -671,7 +697,7 @@
       "description": "Open-source, self-hosted BI & analytics platform for TPT Keystone — a free Tableau/Looker alternative with a drag-and-drop query builder, real-time dashboards, and AI-powered natural language querying.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1,
+      "stars": 0,
       "pushed_at": "2026-07-27T01:46:02Z",
       "done": 104,
       "left": 8
@@ -688,7 +714,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-14T21:56:57Z",
+      "pushed_at": "2026-12-21T12:33:36Z",
       "done": 97,
       "left": 36
     },
@@ -813,9 +839,9 @@
         "threejs"
       ],
       "stars": 6,
-      "pushed_at": "2026-12-13T03:17:33Z",
-      "done": 180,
-      "left": 12
+      "pushed_at": "2026-12-21T07:10:19Z",
+      "done": 192,
+      "left": 24
     },
     {
       "name": "tpt-buildsmart",
@@ -917,15 +943,40 @@
       "left": 18
     },
     {
+      "name": "tpt-cci",
+      "url": "https://github.com/tpt-solutions/tpt-cci",
+      "description": "Zero-copy, OS-backed shared-memory infrastructure for tensors, knowledge graphs and agents (Computer-Computer Interaction). Rust, lean dependencies, Vulkan compute on arena memory.",
+      "language": "Rust",
+      "topics": [
+        "knowledge-graph",
+        "multi-agent",
+        "rust",
+        "shared-memory",
+        "tensor",
+        "vulkan"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-24T14:17:44Z",
+      "done": 78,
+      "left": 6
+    },
+    {
       "name": "tpt-cerebrum",
       "url": "https://github.com/tpt-solutions/tpt-cerebrum",
       "description": "First-principles, multi-scale computational platform for the central nervous system — unifying electrophysiology, neuroimaging, connectomics, and molecular neurobiology into a single Digital Brain environment.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "computational-neuroscience",
+        "electrophysiology",
+        "graph-database",
+        "neuroimaging",
+        "neuroscience",
+        "rust"
+      ],
       "stars": 0,
-      "pushed_at": "2026-08-07T12:16:19Z",
-      "done": 152,
-      "left": 1
+      "pushed_at": "2026-12-26T06:43:31Z",
+      "done": 153,
+      "left": 0
     },
     {
       "name": "tpt-certus",
@@ -944,7 +995,7 @@
       "description": "Open-source, memory-safe vehicle operating system written in Rust — a safe AUTOSAR replacement with unified CAN/Ethernet/LIN bus abstraction, atomic OTA updates, and a plug-and-play autonomous driving interface.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-07-20T11:16:08Z",
       "done": 66,
       "left": 8
@@ -992,6 +1043,26 @@
       "pushed_at": "2026-07-20T12:25:17Z",
       "done": 100,
       "left": 4
+    },
+    {
+      "name": "tpt-civil",
+      "url": "https://github.com/tpt-solutions/tpt-civil",
+      "description": "Parametric civil asset designers in Rust: retaining walls, roads, bridges, drainage, water supply, dams, tunnels, airfields and ports, sharing one core.",
+      "language": "Rust",
+      "topics": [
+        "bill-of-quantities",
+        "civil-engineering",
+        "geospatial",
+        "infrastructure",
+        "parametric-design",
+        "rust",
+        "structural-engineering",
+        "wasm"
+      ],
+      "stars": 0,
+      "pushed_at": "2026-12-25T12:41:45Z",
+      "done": 145,
+      "left": 3
     },
     {
       "name": "tpt-cli",
@@ -1263,7 +1334,7 @@
       "description": "Rust toolchain for compiling AI models onto edge hardware. Ingests ONNX, GGUF, PyTorch, Keras and TFLite models, then quantizes, partitions and pre-flights them for ESP32 swarms (alloy), FPGA overlays (fusion) and PCB/netlist simulation (element). Includes a CLI, a web observer with a swarm topology map, and CI.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 2,
       "pushed_at": "2026-10-02T21:49:30Z",
       "done": 86,
       "left": 21
@@ -1308,9 +1379,9 @@
         "slh-dsa"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-20T08:01:25Z",
-      "done": 189,
-      "left": 18
+      "pushed_at": "2026-12-23T08:03:13Z",
+      "done": 215,
+      "left": 11
     },
     {
       "name": "tpt-crypto-rustls",
@@ -1440,7 +1511,7 @@
         "web3"
       ],
       "stars": 0,
-      "pushed_at": "2025-09-13T05:46:27Z",
+      "pushed_at": "2026-12-26T22:22:46Z",
       "done": null,
       "left": null
     },
@@ -1577,7 +1648,7 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-15T07:04:57Z",
+      "pushed_at": "2026-12-22T07:05:12Z",
       "done": 148,
       "left": 2
     },
@@ -1826,7 +1897,7 @@
         "thermodynamics"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-12T15:22:08Z",
+      "pushed_at": "2026-12-26T15:22:22Z",
       "done": 178,
       "left": 11
     },
@@ -1834,12 +1905,23 @@
       "name": "tpt-enuma",
       "url": "https://github.com/tpt-solutions/tpt-enuma",
       "description": "Pure Rust, zero-dependency formal verification engine: an in-process DPLL(T) SMT solver for contract, bounds, and overflow checking.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "dpll-t",
+        "formal-verification",
+        "linear-arithmetic",
+        "proof-checking",
+        "rust",
+        "sat-solver",
+        "smt",
+        "smt-lib",
+        "smt-solver",
+        "static-analysis"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-17T02:53:11Z",
-      "done": 0,
-      "left": 68
+      "pushed_at": "2026-12-21T18:39:53Z",
+      "done": 102,
+      "left": 4
     },
     {
       "name": "tpt-episteme",
@@ -1876,7 +1958,7 @@
         "rust"
       ],
       "stars": 12,
-      "pushed_at": "2026-12-19T05:47:15Z",
+      "pushed_at": "2026-12-23T02:44:08Z",
       "done": 234,
       "left": 0
     },
@@ -2045,9 +2127,9 @@
         "snapshots"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-26T00:51:52Z",
-      "done": 69,
-      "left": 36
+      "pushed_at": "2026-12-27T07:16:44Z",
+      "done": 73,
+      "left": 30
     },
     {
       "name": "tpt-finder",
@@ -2277,7 +2359,7 @@
         "rust"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-19T14:32:35Z",
+      "pushed_at": "2026-12-26T14:32:36Z",
       "done": 176,
       "left": 19
     },
@@ -2385,8 +2467,8 @@
         "rust",
         "tptir"
       ],
-      "stars": 0,
-      "pushed_at": "2026-12-19T18:38:47Z",
+      "stars": 1,
+      "pushed_at": "2026-12-21T20:14:25Z",
       "done": 333,
       "left": 27
     },
@@ -2474,7 +2556,7 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-16T18:55:30Z",
+      "pushed_at": "2026-12-23T18:55:23Z",
       "done": 121,
       "left": 55
     },
@@ -2604,7 +2686,7 @@
       "description": "Pure-Rust, hardware-agnostic edge AI inference runtime — compile-time tensor shape checking, AOT code generation, zero-allocation execution, and ONNX support. No CUDA, no Python, no C++ toolchains.",
       "language": "Rust",
       "topics": [],
-      "stars": 0,
+      "stars": 2,
       "pushed_at": "2026-09-24T01:18:42Z",
       "done": 110,
       "left": 2
@@ -2749,7 +2831,7 @@
         "vp9"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-19T06:52:48Z",
+      "pushed_at": "2026-12-26T06:52:23Z",
       "done": 5,
       "left": 3
     },
@@ -2811,11 +2893,20 @@
       "url": "https://github.com/tpt-solutions/tpt-lattice",
       "description": "Open-source, real-time collaborative spreadsheet engine built in Rust/Wasm with a strictly-typed formula language, CRDT-based sync, and a Canvas/WebGL renderer.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "axum",
+        "crdt",
+        "formula-engine",
+        "rust",
+        "spreadsheet",
+        "spreadsheet-engine",
+        "wasm",
+        "webassembly"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-16T10:33:44Z",
-      "done": 149,
-      "left": 7
+      "pushed_at": "2026-12-25T10:38:03Z",
+      "done": 173,
+      "left": 6
     },
     {
       "name": "tpt-law",
@@ -2953,7 +3044,7 @@
         "seccomp"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-07T09:55:42Z",
+      "pushed_at": "2026-12-21T09:53:55Z",
       "done": 189,
       "left": 20
     },
@@ -2973,11 +3064,22 @@
       "url": "https://github.com/tpt-solutions/tpt-llm",
       "description": "Pure-Rust, zero-copy, verification-first LLM training orchestrator: data, tokenizers, optimizers, scale.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "autodiff",
+        "deep-learning",
+        "llm",
+        "machine-learning",
+        "mamba",
+        "pretraining",
+        "rust",
+        "rwkv",
+        "tokenizer",
+        "transformer"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-20T08:00:50Z",
-      "done": 76,
-      "left": 16
+      "pushed_at": "2026-12-21T19:38:30Z",
+      "done": 102,
+      "left": 17
     },
     {
       "name": "tpt-local-ai",
@@ -3138,34 +3240,58 @@
       "name": "tpt-mathl",
       "url": "https://github.com/tpt-solutions/tpt-mathl",
       "description": "Rust-native executable mathematics: theorems as Rust programs with compile-time contracts, discharged by an integrated QF_LRA solver.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "compile-time-verification",
+        "design-by-contract",
+        "formal-verification",
+        "proc-macro",
+        "rust",
+        "smt"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-17T02:02:31Z",
-      "done": 0,
-      "left": 144
+      "pushed_at": "2026-12-21T10:18:04Z",
+      "done": 116,
+      "left": 41
     },
     {
       "name": "tpt-mathl-kernel",
       "url": "https://github.com/tpt-solutions/tpt-mathl-kernel",
       "description": "AI-native verification kernel in pure Rust: a stateless, embeddable, batchable proof checker for agent workloads. Dependent type theory, structured errors,",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "dependent-type-theory",
+        "formal-verification",
+        "proof-assistant",
+        "proof-checker",
+        "rust",
+        "smt",
+        "theorem-prover"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-17T02:13:52Z",
-      "done": 0,
-      "left": 62
+      "pushed_at": "2026-12-27T04:25:25Z",
+      "done": 45,
+      "left": 18
     },
     {
       "name": "tpt-mathlib",
       "url": "https://github.com/tpt-solutions/tpt-mathlib",
       "description": "Pure-Rust toolkit that compiles formal mathematics (Lean/Mathlib) into verified Rust code, tooling and FFI bridges. Dual MIT/Apache-2.0.",
-      "language": null,
-      "topics": [],
+      "language": "Rust",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "linear-arithmetic",
+        "mathlib",
+        "rust",
+        "smt",
+        "theorem-proving"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-17T01:47:16Z",
-      "done": 0,
-      "left": 87
+      "pushed_at": "2026-12-26T22:23:32Z",
+      "done": 115,
+      "left": 16
     },
     {
       "name": "tpt-mathr",
@@ -3292,13 +3418,24 @@
       "left": 75
     },
     {
+      "name": "tpt-microdrama",
+      "url": "https://github.com/tpt-solutions/tpt-microdrama",
+      "description": "Local-first orchestration engine that turns a text script into a 1080x1920 AI-generated vertical short drama MP4, running on an 8 GB RTX 3050. MIT OR Apache-2.0.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-27T04:42:55Z",
+      "done": 72,
+      "left": 14
+    },
+    {
       "name": "tpt-microlog",
       "url": "https://github.com/tpt-solutions/tpt-microlog",
       "description": "Ultra-lightweight, guaranteed-delivery telemetry & log router in pure Rust. < 20 MB RAM, < 2% CPU, 10x compression, zero infrastructure. Native bindings for Python, JavaScript/WASM, Go, and C. Dual-licensed MIT / Apache-2.0.",
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-16T16:24:24Z",
+      "pushed_at": "2026-12-23T16:24:13Z",
       "done": 154,
       "left": 6
     },
@@ -3331,7 +3468,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-17T23:34:40Z",
+      "pushed_at": "2026-12-21T07:49:55Z",
       "done": 126,
       "left": 35
     },
@@ -3380,7 +3517,7 @@
         "ssa",
         "toolchain"
       ],
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-20T19:37:32Z",
       "done": 104,
       "left": 31
@@ -3600,9 +3737,9 @@
         "wgpu"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-26T17:51:47Z",
-      "done": 224,
-      "left": 3
+      "pushed_at": "2026-12-25T10:30:35Z",
+      "done": 258,
+      "left": 5
     },
     {
       "name": "tpt-nova-games",
@@ -3618,9 +3755,9 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-06T17:24:26Z",
-      "done": 124,
-      "left": 2
+      "pushed_at": "2026-12-25T10:41:26Z",
+      "done": 134,
+      "left": 13
     },
     {
       "name": "tpt-nova-sim",
@@ -3674,12 +3811,12 @@
       "name": "tpt-ocr",
       "url": "https://github.com/tpt-solutions/tpt-ocr",
       "description": "Pure-Rust OCR engine: no_std core, zero-copy images, clean-room CRNN/CTC recognition, MIT OR Apache-2.0.",
-      "language": null,
+      "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-29T11:31:45Z",
-      "done": 2,
-      "left": 52
+      "pushed_at": "2026-12-22T18:44:46Z",
+      "done": 74,
+      "left": 17
     },
     {
       "name": "tpt-odyssey",
@@ -3830,7 +3967,7 @@
         "stripe-alternative"
       ],
       "stars": 5,
-      "pushed_at": "2026-12-17T02:59:32Z",
+      "pushed_at": "2026-12-24T02:16:19Z",
       "done": 58,
       "left": 3
     },
@@ -3865,7 +4002,7 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-17T19:34:55Z",
+      "pushed_at": "2026-12-24T19:34:19Z",
       "done": 174,
       "left": 4
     },
@@ -4073,9 +4210,15 @@
       "url": "https://github.com/tpt-solutions/tpt-prism",
       "description": "Pure-MIT-or-Apache-2.0, zero-build-script GPU rasterization substrate for the TPT engine. Replaces wgpu's runtime validation with type-state encoding and formal contracts. Vulkan, Metal, DX12.",
       "language": "Rust",
-      "topics": [],
+      "topics": [
+        "gpu",
+        "graphics",
+        "rasterization",
+        "rendering",
+        "rust"
+      ],
       "stars": 0,
-      "pushed_at": "2026-12-15T17:53:48Z",
+      "pushed_at": "2026-12-23T13:47:25Z",
       "done": 80,
       "left": 12
     },
@@ -4209,7 +4352,7 @@
         "rust"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-13T13:03:49Z",
+      "pushed_at": "2026-12-20T13:04:10Z",
       "done": 153,
       "left": 13
     },
@@ -4275,7 +4418,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-15T01:33:52Z",
+      "pushed_at": "2026-12-22T03:40:00Z",
       "done": 115,
       "left": 0
     },
@@ -4295,9 +4438,9 @@
         "websocket"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-16T01:06:23Z",
-      "done": 50,
-      "left": 42
+      "pushed_at": "2026-12-25T12:47:24Z",
+      "done": 60,
+      "left": 32
     },
     {
       "name": "tpt-q-phase",
@@ -4361,7 +4504,7 @@
       "language": "Python",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-13T17:11:39Z",
+      "pushed_at": "2026-12-20T09:06:27Z",
       "done": null,
       "left": null
     },
@@ -4508,7 +4651,7 @@
         "ruc"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-15T04:34:26Z",
+      "pushed_at": "2026-12-22T04:34:43Z",
       "done": 154,
       "left": 47
     },
@@ -4840,7 +4983,7 @@
         "verilog",
         "vlsi"
       ],
-      "stars": 1,
+      "stars": 3,
       "pushed_at": "2026-09-15T18:47:32Z",
       "done": 82,
       "left": 5
@@ -4862,7 +5005,7 @@
         "sse2"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-14T13:09:14Z",
+      "pushed_at": "2026-12-21T13:08:59Z",
       "done": 347,
       "left": 86
     },
@@ -4936,9 +5079,9 @@
         "wasm"
       ],
       "stars": 0,
-      "pushed_at": "2026-10-27T11:48:43Z",
-      "done": 143,
-      "left": 17
+      "pushed_at": "2026-12-25T20:57:37Z",
+      "done": 144,
+      "left": 16
     },
     {
       "name": "tpt-somatic",
@@ -5013,7 +5156,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-06T14:54:41Z",
+      "pushed_at": "2026-12-25T19:39:28Z",
       "done": 193,
       "left": 25
     },
@@ -5068,7 +5211,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 1,
-      "pushed_at": "2026-12-20T04:12:05Z",
+      "pushed_at": "2026-12-27T04:12:09Z",
       "done": 224,
       "left": 2
     },
@@ -5142,7 +5285,7 @@
       "name": "tpt-syntaxis",
       "url": "https://github.com/tpt-solutions/tpt-syntaxis",
       "description": "Maths. Rust + Lean 4 engine that discovers, verifies, minimizes, and publishes novel theorems — symbolic search by default, AI-assisted when you want it.",
-      "language": "Rust",
+      "language": "Lean",
       "topics": [
         "automated-theorem-proving",
         "formal-verification",
@@ -5154,9 +5297,9 @@
         "theorem-proving"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-17T10:07:50Z",
-      "done": 31,
-      "left": 4
+      "pushed_at": "2026-12-20T10:07:22Z",
+      "done": 33,
+      "left": 3
     },
     {
       "name": "tpt-system-zero",
@@ -5368,9 +5511,9 @@
         "z3"
       ],
       "stars": 0,
-      "pushed_at": "2026-11-12T03:13:04Z",
-      "done": 129,
-      "left": 14
+      "pushed_at": "2026-12-24T22:43:52Z",
+      "done": 147,
+      "left": 1
     },
     {
       "name": "tpt-terminal-ui",
@@ -5401,7 +5544,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-13T21:12:22Z",
+      "pushed_at": "2026-12-26T02:54:58Z",
       "done": 92,
       "left": 2
     },
@@ -5511,7 +5654,7 @@
         "transit"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-19T11:43:08Z",
+      "pushed_at": "2026-12-26T12:54:41Z",
       "done": null,
       "left": null
     },
@@ -5573,7 +5716,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-11-10T18:45:10Z",
+      "pushed_at": "2026-12-22T18:43:44Z",
       "done": 194,
       "left": 5
     },
@@ -5614,7 +5757,7 @@
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-12T14:52:14Z",
+      "pushed_at": "2026-12-26T14:52:11Z",
       "done": 85,
       "left": 1
     },
@@ -5630,8 +5773,8 @@
         "parametric-cad",
         "rust"
       ],
-      "stars": 1,
-      "pushed_at": "2026-12-17T03:20:47Z",
+      "stars": 2,
+      "pushed_at": "2026-12-24T00:43:57Z",
       "done": 225,
       "left": 6
     },
@@ -5669,13 +5812,24 @@
       "left": 3
     },
     {
+      "name": "tpt-vita",
+      "url": "https://github.com/tpt-solutions/tpt-vita",
+      "description": "Formal verification engine for personalized medicine: a Rust workspace that compiles patient omic data into state machines and proves AI-proposed interventions safe and effective with SMT and probabilistic checks. Pure MIT/BSD dependency policy.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "pushed_at": "2026-12-25T12:10:50Z",
+      "done": 70,
+      "left": 8
+    },
+    {
       "name": "tpt-vitalis",
       "url": "https://github.com/tpt-solutions/tpt-vitalis",
       "description": "The survival layer beneath intelligence — a portable Rust stack (sense, metabolism, memory, replication, defense) that lets autonomous AI agents persist, migrate, and thrive without centralized infrastructure.",
       "language": "Rust",
       "topics": [],
       "stars": 0,
-      "pushed_at": "2026-12-18T10:23:53Z",
+      "pushed_at": "2026-12-25T10:23:28Z",
       "done": 193,
       "left": 6
     },
@@ -5953,9 +6107,9 @@
         "webassembly"
       ],
       "stars": 1,
-      "pushed_at": "2026-12-19T09:05:37Z",
-      "done": 200,
-      "left": 16
+      "pushed_at": "2026-12-24T10:14:36Z",
+      "done": 201,
+      "left": 15
     },
     {
       "name": "tpt-wasmforge",
@@ -6056,9 +6210,9 @@
         "windowing"
       ],
       "stars": 0,
-      "pushed_at": "2026-12-13T11:58:57Z",
-      "done": 97,
-      "left": 11
+      "pushed_at": "2026-12-25T00:34:22Z",
+      "done": 101,
+      "left": 9
     },
     {
       "name": "tpt-workflow",
